@@ -1,0 +1,20 @@
+{
+  "menu": "Menu",
+  "dashboard": "Tableau de bord",
+  "contentStudio": "Studio de contenu",
+  "mediaLibrary": "Bibliothèque de médias",
+  "calendar": "Calendrier",
+  "scheduler": "Planificateur de file d'attente",
+  "analytics": "Analyses",
+  "competitors": "Concurrents",
+  "comments": "Commentaires",
+  "socialAccounts": "Comptes sociaux",
+  "agency": "Agence",
+  "settings": "Paramètres",
+  "approvals": "Approbations",
+  "auditLogs": "Journal d'audit",
+  "activeWorkspace": "Espace de travail actif :",
+  "openMenu": "Ouvrir le menu",
+  "logout": "Se déconnecter",
+  "loadingPanel": "Chargement du panneau…"
+}

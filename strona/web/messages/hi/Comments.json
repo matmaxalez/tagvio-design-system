@@ -1,0 +1,34 @@
+{
+  "title": "टिप्पणियाँ",
+  "subtitle": "अपने कनेक्ट किए गए YouTube अकाउंट से टिप्पणियों की समीक्षा करें और उनका जवाब दें।",
+  "connectedAccountsTitle": "कनेक्ट किए गए YouTube अकाउंट",
+  "noAccounts": "कोई कनेक्ट किया गया YouTube अकाउंट नहीं। \"सोशल अकाउंट\" के अंतर्गत एक कनेक्ट करें।",
+  "syncing": "सिंक हो रहा है…",
+  "sync": "सिंक करें",
+  "syncSuccess": "{count, plural, =0 {कोई टिप्पणी नहीं} one {# टिप्पणी} other {# टिप्पणियाँ}} सिंक की गईं।",
+  "syncErrors": "({count, plural, one {# त्रुटि} other {# त्रुटियाँ}})",
+  "syncError": "टिप्पणियाँ सिंक करने में विफल।",
+  "suggestError": "जवाब सुझाने में विफल।",
+  "replySent": "जवाब भेजा गया।",
+  "replyError": "जवाब भेजने में विफल।",
+  "emptyTitle": "कोई टिप्पणी नहीं।",
+  "emptyHint": "ऊपर एक YouTube अकाउंट सिंक करें।",
+  "yourReply": "आपका जवाब:",
+  "replyPlaceholder": "एक जवाब लिखें…",
+  "sending": "भेजा जा रहा है…",
+  "sendReply": "जवाब भेजें",
+  "generating": "जनरेट हो रहा है…",
+  "suggestReply": "AI: जवाब सुझाएँ",
+  "sentimentTitle": "भावना: {sentiment}",
+  "tabs": {
+    "all": "सभी",
+    "unread": "अपठित",
+    "read": "पढ़े गए",
+    "replied": "जवाब दिए गए"
+  },
+  "sentiment": {
+    "positive": "सकारात्मक",
+    "negative": "नकारात्मक",
+    "neutral": "तटस्थ"
+  }
+}

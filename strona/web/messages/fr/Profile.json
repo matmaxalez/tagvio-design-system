@@ -1,0 +1,18 @@
+{
+  "pageTitle": "Votre profil",
+  "pageDescription": "Gérez vos informations personnelles, votre mot de passe et les paramètres de sécurité de votre compte.",
+  "loading": "Chargement du profil…",
+  "profileCardTitle": "Détails du profil",
+  "emailLabel": "Adresse e-mail (ne peut pas être modifiée)",
+  "nameLabel": "Nom complet / Nom",
+  "profileSuccess": "Détails du profil mis à jour avec succès.",
+  "updateError": "Échec de la mise à jour du profil.",
+  "saveChanges": "Enregistrer les modifications",
+  "changePassword": "Changer le mot de passe",
+  "currentPasswordLabel": "Mot de passe actuel",
+  "newPasswordLabel": "Nouveau mot de passe",
+  "confirmPasswordLabel": "Confirmer le nouveau mot de passe",
+  "passwordMismatch": "Les nouveaux mots de passe ne correspondent pas.",
+  "passwordChangeError": "Échec du changement de mot de passe.",
+  "passwordSuccess": "Mot de passe changé avec succès."
+}

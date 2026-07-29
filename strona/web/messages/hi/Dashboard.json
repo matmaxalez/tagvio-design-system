@@ -1,0 +1,102 @@
+{
+  "title": "डैशबोर्ड",
+  "welcome": "वापसी पर स्वागत है, {name}! अपने प्रकाशन और एनालिटिक्स एक ही जगह प्रबंधित करें।",
+  "loadingDashboard": "डैशबोर्ड लोड हो रहा है...",
+  "errors": {
+    "loadFailed": "डैशबोर्ड लोड करने में विफल। कृपया पुनः प्रयास करें।",
+    "workspaceCreateFailed": "वर्कस्पेस नहीं बनाया जा सका।",
+    "inviteFailed": "आमंत्रण सहेजा नहीं जा सका।",
+    "roleUpdateFailed": "सदस्य की भूमिका अपडेट नहीं की जा सकी।",
+    "removeMemberFailed": "सदस्य को हटाया नहीं जा सका।",
+    "retryFailed": "प्रकाशन पुनः प्रयास में विफल।"
+  },
+  "setup": {
+    "welcomeTitle": "Tagv में आपका स्वागत है!",
+    "welcomeSubtitle": "कंटेंट शेड्यूल करना शुरू करने के लिए अपना पहला वर्कस्पेस बनाएँ।",
+    "workspaceNameLabel": "वर्कस्पेस नाम",
+    "workspaceNamePlaceholder": "जैसे My Company",
+    "timezoneLabel": "डिफ़ॉल्ट टाइमज़ोन",
+    "creating": "वर्कस्पेस बनाया जा रहा है...",
+    "getStarted": "शुरू करें"
+  },
+  "quickActions": {
+    "contentStudio": "कंटेंट स्टूडियो",
+    "createPost": "पोस्ट बनाएँ",
+    "mediaLibrary": "मीडिया लाइब्रेरी",
+    "uploadFile": "फ़ाइल अपलोड करें",
+    "socialAccounts": "सोशल अकाउंट",
+    "connectChannel": "चैनल कनेक्ट करें",
+    "publishingCalendar": "प्रकाशन कैलेंडर",
+    "openCalendar": "कैलेंडर खोलें"
+  },
+  "checklist": {
+    "heading": "आरंभ करने की चेकलिस्ट",
+    "hide": "चेकलिस्ट छिपाएँ",
+    "show": "चेकलिस्ट दिखाएँ",
+    "done": "पूर्ण",
+    "pending": "लंबित",
+    "start": "शुरू करें",
+    "steps": {
+      "createWorkspace": "वर्कस्पेस बनाएँ",
+      "connectProfile": "प्रोफ़ाइल कनेक्ट करें",
+      "uploadMedia": "मीडिया अपलोड करें",
+      "draftVariant": "वैरिएंट का ड्राफ्ट बनाएँ",
+      "schedulePost": "पोस्ट शेड्यूल करें"
+    }
+  },
+  "failures": {
+    "heading": "सक्रिय प्रकाशन विफलताएँ ({count})",
+    "failedAt": "विफल हुआ",
+    "retrying": "पुनः प्रयास हो रहा है...",
+    "queueDetails": "कतार विवरण"
+  },
+  "queue": {
+    "heading": "आगामी कतार",
+    "empty": "कोई आगामी प्रकाशन कतार में नहीं।",
+    "scheduleVariant": "वैरिएंट शेड्यूल करें",
+    "colSchedule": "शेड्यूल",
+    "colTitle": "शीर्षक",
+    "colPlatform": "प्लेटफ़ॉर्म",
+    "colStatus": "स्थिति"
+  },
+  "media": {
+    "heading": "हाल के अपलोड",
+    "manage": "मीडिया प्रबंधित करें",
+    "empty": "अभी तक कोई मीडिया अपलोड नहीं हुआ।",
+    "upload": "मीडिया अपलोड करें",
+    "video": "वीडियो"
+  },
+  "profiles": {
+    "heading": "कनेक्टेड प्रोफ़ाइल",
+    "manage": "प्रबंधित करें",
+    "empty": "कोई सोशल अकाउंट कनेक्ट नहीं है।",
+    "connect": "प्रोफ़ाइल कनेक्ट करें"
+  },
+  "team": {
+    "heading": "टीम सेटिंग्स",
+    "noMembers": "कोई सदस्य लोड नहीं हुआ।",
+    "you": "(आप)",
+    "remove": "हटाएँ",
+    "inviteMember": "सदस्य आमंत्रित करें",
+    "emailPlaceholder": "email@example.com",
+    "inviteRole": "आमंत्रण भूमिका",
+    "savedMessage": "आमंत्रण सहेजा गया! उपयोगकर्ता को शामिल होने देने के लिए यह लिंक साझा करें:",
+    "copyLink": "लिंक कॉपी करें",
+    "inviting": "आमंत्रित किया जा रहा है...",
+    "sendInvitation": "आमंत्रण भेजें"
+  },
+  "workspaces": {
+    "heading": "वर्कस्पेस ({count})",
+    "newNameLabel": "नए वर्कस्पेस का नाम",
+    "newNamePlaceholder": "जैसे My Next Workspace",
+    "timezoneLabel": "टाइमज़ोन",
+    "creating": "बनाया जा रहा है...",
+    "create": "वर्कस्पेस बनाएँ"
+  },
+  "roles": {
+    "owner": "मालिक",
+    "admin": "एडमिन",
+    "editor": "एडिटर",
+    "viewer": "व्यूअर"
+  }
+}

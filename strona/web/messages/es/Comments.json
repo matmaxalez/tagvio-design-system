@@ -1,0 +1,34 @@
+{
+  "title": "Comentarios",
+  "subtitle": "Revisa y responde a los comentarios de tus cuentas de YouTube conectadas.",
+  "connectedAccountsTitle": "Cuentas de YouTube conectadas",
+  "noAccounts": "No hay cuentas de YouTube conectadas. Conecta una en \"Cuentas sociales\".",
+  "syncing": "Sincronizando…",
+  "sync": "Sincronizar",
+  "syncSuccess": "Se sincronizaron {count, plural, =0 {sin comentarios} one {# comentario} other {# comentarios}}.",
+  "syncErrors": "({count, plural, one {# error} other {# errores}})",
+  "syncError": "No se pudieron sincronizar los comentarios.",
+  "suggestError": "No se pudo sugerir una respuesta.",
+  "replySent": "Respuesta enviada.",
+  "replyError": "No se pudo enviar la respuesta.",
+  "emptyTitle": "No hay comentarios.",
+  "emptyHint": "Sincroniza una cuenta de YouTube arriba.",
+  "yourReply": "Tu respuesta:",
+  "replyPlaceholder": "Escribe una respuesta…",
+  "sending": "Enviando…",
+  "sendReply": "Enviar respuesta",
+  "generating": "Generando…",
+  "suggestReply": "IA: Sugerir respuesta",
+  "sentimentTitle": "Sentimiento: {sentiment}",
+  "tabs": {
+    "all": "Todos",
+    "unread": "No leídos",
+    "read": "Leídos",
+    "replied": "Respondidos"
+  },
+  "sentiment": {
+    "positive": "positivo",
+    "negative": "negativo",
+    "neutral": "neutral"
+  }
+}

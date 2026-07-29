@@ -1,0 +1,20 @@
+{
+  "menu": "मेनू",
+  "dashboard": "डैशबोर्ड",
+  "contentStudio": "कंटेंट स्टूडियो",
+  "mediaLibrary": "मीडिया लाइब्रेरी",
+  "calendar": "कैलेंडर",
+  "scheduler": "क्यू प्लानर",
+  "analytics": "एनालिटिक्स",
+  "competitors": "प्रतिस्पर्धी",
+  "comments": "टिप्पणियाँ",
+  "socialAccounts": "सोशल अकाउंट",
+  "agency": "एजेंसी",
+  "settings": "सेटिंग्स",
+  "approvals": "स्वीकृतियाँ",
+  "auditLogs": "ऑडिट लॉग",
+  "activeWorkspace": "सक्रिय वर्कस्पेस:",
+  "openMenu": "मेनू खोलें",
+  "logout": "लॉग आउट",
+  "loadingPanel": "पैनल लोड हो रहा है…"
+}

@@ -1,0 +1,35 @@
+{
+  "calendar": {
+    "missingToken": "Jeton de calendrier partagé manquant.",
+    "loadError": "Impossible de charger le calendrier partagé.",
+    "loading": "Chargement du calendrier partagé...",
+    "defaultWorkspace": "Calendrier partagé",
+    "defaultShareName": "Révision client",
+    "intro": "Examinez les publications planifiées et approuvez le contenu en attente.",
+    "passwordPlaceholder": "Mot de passe, si requis",
+    "postApproved": "Publication approuvée.",
+    "postRejected": "Publication rejetée.",
+    "decisionFailed": "Échec de la décision.",
+    "nameAndCommentRequired": "Veuillez saisir votre nom et un commentaire avant de soumettre.",
+    "commentSubmitted": "Commentaire soumis.",
+    "commentFailed": "Échec du commentaire.",
+    "scheduledPosts": "Publications planifiées",
+    "noScheduledPosts": "Aucune publication planifiée n'est disponible dans cette vue partagée.",
+    "waitingApproval": "En attente d'approbation",
+    "noPendingApprovals": "Aucune publication en attente d'approbation.",
+    "commentPlaceholder": "Commentaire facultatif pour approuver/rejeter",
+    "approve": "Approuver",
+    "reject": "Rejeter",
+    "leaveCommentTitle": "Laisser un commentaire (sans approuver ni rejeter)",
+    "yourNamePlaceholder": "Votre nom",
+    "yourCommentPlaceholder": "Votre commentaire",
+    "send": "Envoyer",
+    "noPreviewText": "Aucun texte d'aperçu",
+    "untitledPost": "Publication sans titre"
+  },
+  "offline": {
+    "title": "Aucune connexion internet",
+    "message": "Nous n'avons pas pu charger cette page. Vérifiez votre connexion et réessayez.",
+    "retry": "Réessayer"
+  }
+}

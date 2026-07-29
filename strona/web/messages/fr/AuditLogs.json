@@ -1,0 +1,39 @@
+{
+  "title": "Journaux d'audit",
+  "backToDashboard": "Tableau de bord",
+  "exportCsv": "Exporter en CSV",
+  "exporting": "Exportation…",
+  "adminOnly": "Administrateurs uniquement",
+  "errorLoad": "Échec du chargement des journaux d'audit.",
+  "errorAccessDenied": "Seuls les propriétaires et administrateurs de l'espace de travail peuvent consulter les journaux d'audit.",
+  "errorExport": "Échec de l'exportation des journaux d'audit.",
+  "filterByAction": "Filtrer par action",
+  "actionPlaceholder": "p. ex. content_item.created",
+  "entityType": "Type d'entité",
+  "allEntityTypes": "Tous les types d'entités",
+  "apply": "Appliquer",
+  "clear": "Effacer",
+  "totalEntries": "{count} entrées au total",
+  "groups": {
+    "allActions": "Toutes les actions",
+    "workspace": "Espace de travail",
+    "members": "Membres",
+    "socialAccounts": "Comptes sociaux",
+    "content": "Contenu",
+    "publishing": "Publication"
+  },
+  "emptyTitle": "Aucun journal d'audit trouvé",
+  "emptyDescription": "Essayez de modifier les filtres ou revenez après avoir effectué quelques actions.",
+  "th": {
+    "action": "Action",
+    "entity": "Entité",
+    "user": "Utilisateur",
+    "time": "Heure"
+  },
+  "system": "système",
+  "entityId": "Identifiant de l'entité",
+  "email": "E-mail",
+  "before": "Avant",
+  "after": "Après",
+  "showing": "Affichage de {from} à {to} sur {total}"
+}

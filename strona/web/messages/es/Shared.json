@@ -1,0 +1,35 @@
+{
+  "calendar": {
+    "missingToken": "Falta el token del calendario compartido.",
+    "loadError": "No se pudo cargar el calendario compartido.",
+    "loading": "Cargando calendario compartido...",
+    "defaultWorkspace": "Calendario compartido",
+    "defaultShareName": "Revisión del cliente",
+    "intro": "Revisa las publicaciones programadas y aprueba el contenido pendiente.",
+    "passwordPlaceholder": "Contraseña, si se requiere",
+    "postApproved": "Publicación aprobada.",
+    "postRejected": "Publicación rechazada.",
+    "decisionFailed": "La decisión falló.",
+    "nameAndCommentRequired": "Introduce tu nombre y un comentario antes de enviar.",
+    "commentSubmitted": "Comentario enviado.",
+    "commentFailed": "El comentario falló.",
+    "scheduledPosts": "Publicaciones programadas",
+    "noScheduledPosts": "No hay publicaciones programadas disponibles en esta vista compartida.",
+    "waitingApproval": "Esperando aprobación",
+    "noPendingApprovals": "No hay publicaciones esperando aprobación.",
+    "commentPlaceholder": "Comentario opcional para aprobar/rechazar",
+    "approve": "Aprobar",
+    "reject": "Rechazar",
+    "leaveCommentTitle": "Deja un comentario (sin aprobar ni rechazar)",
+    "yourNamePlaceholder": "Tu nombre",
+    "yourCommentPlaceholder": "Tu comentario",
+    "send": "Enviar",
+    "noPreviewText": "Sin texto de vista previa",
+    "untitledPost": "Publicación sin título"
+  },
+  "offline": {
+    "title": "Sin conexión a internet",
+    "message": "No pudimos cargar esta página. Comprueba tu conexión e inténtalo de nuevo.",
+    "retry": "Intentar de nuevo"
+  }
+}
