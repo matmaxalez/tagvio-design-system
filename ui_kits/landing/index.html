@@ -1,0 +1,133 @@
+<!-- @dsCard group="Landing" viewport="1440x900" name="Landing Page" -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<script src="../../_ds_bundle.js"></script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<style>
+  body { margin: 0; background: var(--surface-page); }
+  a { color: var(--text-link); }
+  a:hover { color: var(--tagv-violet-deep); }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel">
+const { Button, Badge, Card, StatCard } = window.TagvIoDesignSystem_c6c888;
+
+function Nav() {
+  return (
+    <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: "20px 64px", fontFamily: "var(--font-body)" }}>
+      <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+        <img src="../../assets/logos/symbol-light.png" style={{ width: 30 }} />
+        <span style={{ fontWeight: 700, fontSize: 20, color: "var(--text-primary)" }}>tagv.io</span>
+      </div>
+      <div style={{ display: "flex", gap: 32, fontSize: 14, fontWeight: 500, color: "var(--text-secondary)" }}>
+        <a href="#" style={{ textDecoration: "none", color: "inherit" }}>Product</a>
+        <a href="#" style={{ textDecoration: "none", color: "inherit" }}>Features</a>
+        <a href="#" style={{ textDecoration: "none", color: "inherit" }}>Pricing</a>
+        <a href="#" style={{ textDecoration: "none", color: "inherit" }}>Blog</a>
+      </div>
+      <div style={{ display: "flex", gap: 12, alignItems: "center" }}>
+        <a href="#" style={{ textDecoration: "none", fontSize: 14, fontWeight: 600, color: "var(--text-primary)" }}>Log in</a>
+        <Button size="sm">Start Free Trial →</Button>
+      </div>
+    </div>
+  );
+}
+
+function Hero() {
+  return (
+    <div style={{ display: "flex", alignItems: "center", gap: 64, padding: "40px 64px 80px", fontFamily: "var(--font-body)" }}>
+      <div style={{ flex: 1 }}>
+        <Badge tone="ai">AI-Powered Platform</Badge>
+        <div style={{ fontFamily: "var(--font-display)", fontSize: 56, fontWeight: 700, lineHeight: 1.1, letterSpacing: "-0.02em", margin: "20px 0", color: "var(--text-primary)" }}>
+          Smarter Social.<br />
+          <span style={{ background: "var(--tagv-gradient-full)", WebkitBackgroundClip: "text", backgroundClip: "text", color: "transparent" }}>Stronger Brand.</span>
+        </div>
+        <div style={{ fontSize: 18, color: "var(--text-secondary)", maxWidth: 460, lineHeight: 1.6, marginBottom: 28 }}>
+          The all-in-one AI co-pilot for planning, publishing, analyzing, and growing your brand on social media.
+        </div>
+        <div style={{ display: "flex", gap: 12 }}>
+          <Button size="lg">Start Free Trial →</Button>
+          <Button size="lg" variant="outline">Watch demo</Button>
+        </div>
+      </div>
+      <div style={{ flex: 1 }}>
+        <Card style={{ boxShadow: "var(--shadow-lg)" }}>
+          <div style={{ display: "flex", justifyContent: "space-between", marginBottom: 16 }}>
+            <span style={{ fontWeight: 600, fontSize: 14, color: "var(--text-primary)" }}>Overview</span>
+            <span style={{ fontSize: 12, color: "var(--text-secondary)" }}>Welcome back, Alex</span>
+          </div>
+          <div style={{ display: "flex", gap: 12, marginBottom: 16 }}>
+            <StatCard label="Total Reach" value="2.45M" delta="23.5%" positive />
+            <StatCard label="Engagement" value="128K" delta="18.7%" positive />
+          </div>
+          <svg viewBox="0 0 400 100" style={{ width: "100%", height: 110 }} preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="heroLine" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stopColor="#3882F6" /><stop offset="100%" stopColor="#EC4899" />
+              </linearGradient>
+            </defs>
+            <polyline points="0,80 60,65 120,72 180,40 240,50 300,20 360,30 400,10" fill="none" stroke="url(#heroLine)" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        </Card>
+      </div>
+    </div>
+  );
+}
+
+function Features() {
+  const items = [
+    { title: "Plan & Schedule", desc: "Organize content with smart scheduling.", icon: "▦" },
+    { title: "Create with AI", desc: "Generate captions, ideas, and visuals.", icon: "✦" },
+    { title: "Analyze Performance", desc: "Real-time insights that matter.", icon: "▲" },
+    { title: "Team Collaboration", desc: "Work together with roles, approvals & calendars.", icon: "◎" },
+    { title: "Grow Everywhere", desc: "One platform. All your channels.", icon: "◍" },
+  ];
+  return (
+    <div style={{ padding: "0 64px 80px", fontFamily: "var(--font-body)" }}>
+      <div style={{ textAlign: "center", marginBottom: 40 }}>
+        <div style={{ fontFamily: "var(--font-display)", fontSize: 34, fontWeight: 700, color: "var(--text-primary)" }}>Everything you need. One powerful platform.</div>
+      </div>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(5, 1fr)", gap: 16 }}>
+        {items.map((it) => (
+          <Card key={it.title} hover>
+            <div style={{ width: 40, height: 40, borderRadius: "var(--radius-md)", background: "var(--tagv-gradient-primary)", color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 14, fontSize: 18 }}>{it.icon}</div>
+            <div style={{ fontWeight: 600, fontSize: 15, color: "var(--text-primary)", marginBottom: 6 }}>{it.title}</div>
+            <div style={{ fontSize: 13, color: "var(--text-secondary)", lineHeight: 1.5 }}>{it.desc}</div>
+          </Card>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function CTA() {
+  return (
+    <div style={{ margin: "0 64px 80px", padding: "56px", borderRadius: "var(--radius-2xl)", background: "var(--tagv-navy-900)", textAlign: "center", fontFamily: "var(--font-body)" }}>
+      <div style={{ fontFamily: "var(--font-display)", fontSize: 32, fontWeight: 700, color: "#fff", marginBottom: 12 }}>AI that works as hard as you do.</div>
+      <div style={{ color: "#A6ADCC", fontSize: 16, marginBottom: 28 }}>No credit card required. Cancel anytime.</div>
+      <Button size="lg">Start Your Free 14-Day Trial →</Button>
+    </div>
+  );
+}
+
+function App() {
+  return (
+    <div>
+      <Nav />
+      <Hero />
+      <Features />
+      <CTA />
+    </div>
+  );
+}
+ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+</script>
+</body>
+</html>

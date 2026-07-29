@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="tagGrad" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#3882F6"></stop>
+      <stop offset="55%" stop-color="#7C3AED"></stop>
+      <stop offset="100%" stop-color="#EC4899"></stop>
+    </linearGradient>
+    <mask id="holeMask">
+      <rect x="0" y="0" width="200" height="200" fill="white"></rect>
+      <circle cx="72" cy="72" r="19" fill="black"></circle>
+    </mask>
+  </defs>
+  <g mask="url(#holeMask)">
+    <rect x="42" y="42" width="116" height="116" rx="28" fill="url(#tagGrad)" transform="rotate(45 100 100)"></rect>
+  </g>
+</svg>

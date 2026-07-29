@@ -1,0 +1,140 @@
+<!-- @dsCard group="Dashboard" viewport="1280x760" name="Dashboard — Overview" -->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<script src="../../_ds_bundle.js"></script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<style>
+  body { margin: 0; }
+  a { color: var(--text-link); }
+  a:hover { color: var(--tagv-violet-deep); }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="text/babel">
+const { Button, Badge, StatCard, Card, Tabs, Avatar, Input } = window.TagvIoDesignSystem_c6c888;
+
+const navItems = [
+  { label: "Overview", icon: "◧" },
+  { label: "Calendar", icon: "▦" },
+  { label: "Content", icon: "▤" },
+  { label: "Analytics", icon: "▲" },
+  { label: "Audience", icon: "◍" },
+  { label: "Team", icon: "◎" },
+  { label: "Settings", icon: "⚙" },
+];
+
+function Sidebar({ active, onSelect }) {
+  return (
+    <div style={{ width: 220, background: "var(--tagv-navy-900)", flexShrink: 0, padding: "24px 16px", display: "flex", flexDirection: "column", gap: 4, fontFamily: "var(--font-body)" }}>
+      <div style={{ display: "flex", alignItems: "center", gap: 10, padding: "0 8px 24px" }}>
+        <img src="../../assets/logos/symbol-dark.png" style={{ width: 28 }} />
+        <span style={{ color: "#fff", fontWeight: 700, fontSize: 18 }}>tagv.io</span>
+      </div>
+      {navItems.map((it) => (
+        <div key={it.label} onClick={() => onSelect(it.label)} style={{
+          display: "flex", alignItems: "center", gap: 10, padding: "10px 12px", borderRadius: "var(--radius-md)",
+          color: it.label === active ? "#fff" : "#8A90B5",
+          background: it.label === active ? "linear-gradient(135deg, rgba(56,130,246,0.25), rgba(236,72,153,0.25))" : "transparent",
+          fontSize: 14, fontWeight: 500, cursor: "pointer",
+        }}>
+          <span style={{ width: 18, textAlign: "center" }}>{it.icon}</span>
+          {it.label}
+        </div>
+      ))}
+      <div style={{ marginTop: "auto", display: "flex", alignItems: "center", gap: 10, padding: "12px 8px", borderTop: "1px solid #232A45" }}>
+        <Avatar initials="AK" size={32} />
+        <div>
+          <div style={{ color: "#fff", fontSize: 13, fontWeight: 600 }}>Alex Kim</div>
+          <div style={{ color: "#5B6180", fontSize: 11 }}>Pro plan</div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function ChartCard({ title, sub }) {
+  const points = "0,60 40,50 80,55 120,30 160,38 200,15 240,22 280,5";
+  return (
+    <Card style={{ flex: 1 }}>
+      <div style={{ display: "flex", justifyContent: "space-between", marginBottom: 12 }}>
+        <span style={{ fontSize: 14, fontWeight: 600, color: "var(--text-primary)" }}>{title}</span>
+        <span style={{ fontSize: 12, color: "var(--text-secondary)" }}>{sub}</span>
+      </div>
+      <svg viewBox="0 0 280 70" style={{ width: "100%", height: 90 }} preserveAspectRatio="none">
+        <defs>
+          <linearGradient id={"lg-" + title} x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stopColor="#3882F6" />
+            <stop offset="100%" stopColor="#EC4899" />
+          </linearGradient>
+        </defs>
+        <polyline points={points} fill="none" stroke={"url(#lg-" + title + ")"} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    </Card>
+  );
+}
+
+function App() {
+  const [active, setActive] = React.useState("Overview");
+  const posts = [
+    { platform: "Instagram", time: "Today, 10:00 AM", status: "Scheduled", caption: "Behind the scenes of our new AI captioning feature ✨" },
+    { platform: "LinkedIn", time: "Today, 2:30 PM", status: "Published", caption: "The best brands don't post more. They post smarter." },
+    { platform: "TikTok", time: "Tomorrow, 9:00 AM", status: "Draft", caption: "5 tips for growing your brand's reach in 2026" },
+  ];
+  return (
+    <div style={{ display: "flex", height: "760px", background: "var(--surface-sunken)" }}>
+      <Sidebar active={active} onSelect={setActive} />
+      <div style={{ flex: 1, padding: "28px 36px", overflow: "auto", fontFamily: "var(--font-body)" }}>
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 24 }}>
+          <div>
+            <div style={{ fontFamily: "var(--font-display)", fontSize: 24, fontWeight: 700, color: "var(--text-primary)" }}>Welcome back, Alex</div>
+            <div style={{ fontSize: 13, color: "var(--text-secondary)", marginTop: 2 }}>Here's how your brand performed this week.</div>
+          </div>
+          <div style={{ display: "flex", gap: 10, alignItems: "center" }}>
+            <Tabs tabs={["7 days", "30 days", "90 days"]} active={0} />
+            <Button variant="primary" size="sm">+ New Post</Button>
+          </div>
+        </div>
+
+        <div style={{ display: "flex", gap: 16, marginBottom: 16 }}>
+          <StatCard label="Total Reach" value="2.45M" delta="23.5%" positive />
+          <StatCard label="Engagement" value="128K" delta="18.7%" positive />
+          <StatCard label="New Followers" value="3,204" delta="6.2%" positive />
+          <StatCard label="Posts Scheduled" value="18" />
+        </div>
+
+        <div style={{ display: "flex", gap: 16, marginBottom: 16 }}>
+          <ChartCard title="Performance Overview" sub="Reach · Engagement" />
+        </div>
+
+        <Card>
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 14 }}>
+            <span style={{ fontSize: 15, fontWeight: 600, color: "var(--text-primary)" }}>Upcoming Posts</span>
+            <a href="#" style={{ fontSize: 13, fontWeight: 600, textDecoration: "none" }}>View calendar →</a>
+          </div>
+          <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+            {posts.map((p) => (
+              <div key={p.caption} style={{ display: "flex", alignItems: "center", gap: 14, padding: "12px", borderRadius: "var(--radius-md)", background: "var(--surface-sunken)" }}>
+                <div style={{ width: 40, height: 40, borderRadius: "var(--radius-md)", background: "var(--tagv-gradient-primary)", flexShrink: 0 }} />
+                <div style={{ flex: 1 }}>
+                  <div style={{ fontSize: 13, fontWeight: 500, color: "var(--text-primary)" }}>{p.caption}</div>
+                  <div style={{ fontSize: 12, color: "var(--text-secondary)", marginTop: 2 }}>{p.platform} · {p.time}</div>
+                </div>
+                <Badge tone={p.status === "Published" ? "success" : p.status === "Scheduled" ? "ai" : "neutral"}>{p.status}</Badge>
+              </div>
+            ))}
+          </div>
+        </Card>
+      </div>
+    </div>
+  );
+}
+ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+</script>
+</body>
+</html>

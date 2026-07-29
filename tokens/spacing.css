@@ -1,0 +1,38 @@
+/* tagv.io — spacing, radii & elevation tokens */
+
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* Radii — brand favors soft, generous rounding */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 28px;
+  --radius-pill: 999px;
+
+  /* Elevation — soft, low-contrast in light; glow in dark */
+  --shadow-sm: 0 1px 2px rgba(11, 16, 32, 0.06);
+  --shadow-md: 0 4px 16px rgba(11, 16, 32, 0.08);
+  --shadow-lg: 0 12px 32px rgba(11, 16, 32, 0.12);
+  --shadow-glow-blue: 0 0 32px rgba(56, 130, 246, 0.35);
+  --shadow-glow-violet: 0 0 40px rgba(168, 85, 247, 0.35);
+  --shadow-glow-magenta: 0 0 32px rgba(236, 72, 153, 0.3);
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1); /* @kind other */
+  --duration-fast: 120ms; /* @kind other */
+  --duration-base: 200ms; /* @kind other */
+  --duration-slow: 320ms; /* @kind other */
+}

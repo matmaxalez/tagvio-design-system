@@ -1,0 +1,63 @@
+/* tagv.io — color tokens */
+
+:root {
+  /* Base brand hues */
+  --tagv-sky-blue: #3882F6;
+  --tagv-electric-blue: #6366F1;
+  --tagv-violet: #A855F7;
+  --tagv-violet-deep: #7C3AED;
+  --tagv-magenta: #EC4899;
+  --tagv-pink: #FF7AC8;
+
+  /* Neutrals */
+  --tagv-navy-950: #070B1A;
+  --tagv-navy-900: #0B1020;
+  --tagv-navy-800: #151A2B;
+  --tagv-navy-600: #2A3050;
+  --tagv-navy-400: #5B6180;
+  --tagv-gray-200: #E4E7F5;
+  --tagv-gray-100: #F2F4FA;
+  --tagv-white: #F5F7FF;
+  --tagv-pure-white: #FFFFFF;
+
+  /* Gradients */
+  --tagv-gradient-primary: linear-gradient(135deg, var(--tagv-sky-blue) 0%, var(--tagv-violet) 100%);
+  --tagv-gradient-warm: linear-gradient(135deg, var(--tagv-violet) 0%, var(--tagv-magenta) 100%);
+  --tagv-gradient-full: linear-gradient(135deg, #2D8CFF 0%, var(--tagv-violet-deep) 50%, var(--tagv-magenta) 100%);
+  --tagv-gradient-mark: linear-gradient(160deg, var(--tagv-sky-blue) 0%, var(--tagv-violet-deep) 55%, var(--tagv-magenta) 100%);
+
+  /* Semantic — light theme (default) */
+  --surface-page: var(--tagv-pure-white);
+  --surface-card: var(--tagv-pure-white);
+  --surface-sunken: var(--tagv-gray-100);
+  --surface-inverse: var(--tagv-navy-900);
+  --border-subtle: var(--tagv-gray-200);
+  --border-default: #D8DCF0;
+
+  --text-primary: var(--tagv-navy-900);
+  --text-secondary: var(--tagv-navy-400);
+  --text-inverse: var(--tagv-white);
+  --text-link: var(--tagv-electric-blue);
+
+  --accent-primary: var(--tagv-electric-blue);
+  --accent-gradient: var(--tagv-gradient-primary);
+
+  --success: #16A34A;
+  --warning: #F59E0B;
+  --danger: #EF4444;
+}
+
+/* Dark theme scope — apply data-theme="dark" on a container (e.g. <html>) */
+[data-theme="dark"] {
+  --surface-page: var(--tagv-navy-950);
+  --surface-card: var(--tagv-navy-800);
+  --surface-sunken: #0E1428;
+  --surface-inverse: var(--tagv-pure-white);
+  --border-subtle: #232A45;
+  --border-default: #2E3555;
+
+  --text-primary: var(--tagv-white);
+  --text-secondary: #A6ADCC;
+  --text-inverse: var(--tagv-navy-900);
+  --text-link: #8B9CFF;
+}
