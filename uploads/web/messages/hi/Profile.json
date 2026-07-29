@@ -1,0 +1,18 @@
+{
+  "pageTitle": "आपकी प्रोफ़ाइल",
+  "pageDescription": "अपनी व्यक्तिगत जानकारी, पासवर्ड और अकाउंट सुरक्षा सेटिंग्स प्रबंधित करें।",
+  "loading": "प्रोफ़ाइल लोड हो रही है…",
+  "profileCardTitle": "प्रोफ़ाइल विवरण",
+  "emailLabel": "ईमेल पता (बदला नहीं जा सकता)",
+  "nameLabel": "पूरा नाम / नाम",
+  "profileSuccess": "प्रोफ़ाइल विवरण सफलतापूर्वक अपडेट हो गया।",
+  "updateError": "प्रोफ़ाइल अपडेट करने में विफल।",
+  "saveChanges": "बदलाव सहेजें",
+  "changePassword": "पासवर्ड बदलें",
+  "currentPasswordLabel": "वर्तमान पासवर्ड",
+  "newPasswordLabel": "नया पासवर्ड",
+  "confirmPasswordLabel": "नए पासवर्ड की पुष्टि करें",
+  "passwordMismatch": "नए पासवर्ड मेल नहीं खाते।",
+  "passwordChangeError": "पासवर्ड बदलने में विफल।",
+  "passwordSuccess": "पासवर्ड सफलतापूर्वक बदल गया।"
+}

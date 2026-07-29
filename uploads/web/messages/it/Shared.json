@@ -1,0 +1,35 @@
+{
+  "calendar": {
+    "missingToken": "Token del calendario condiviso mancante.",
+    "loadError": "Impossibile caricare il calendario condiviso.",
+    "loading": "Caricamento calendario condiviso...",
+    "defaultWorkspace": "Calendario condiviso",
+    "defaultShareName": "Revisione cliente",
+    "intro": "Rivedi i post programmati e approva i contenuti in sospeso.",
+    "passwordPlaceholder": "Password, se richiesta",
+    "postApproved": "Post approvato.",
+    "postRejected": "Post rifiutato.",
+    "decisionFailed": "Decisione non riuscita.",
+    "nameAndCommentRequired": "Inserisci il tuo nome e un commento prima di inviare.",
+    "commentSubmitted": "Commento inviato.",
+    "commentFailed": "Invio del commento non riuscito.",
+    "scheduledPosts": "Post programmati",
+    "noScheduledPosts": "Nessun post programmato è disponibile in questa vista condivisa.",
+    "waitingApproval": "In attesa di approvazione",
+    "noPendingApprovals": "Nessun post è in attesa di approvazione.",
+    "commentPlaceholder": "Commento facoltativo per approvare/rifiutare",
+    "approve": "Approva",
+    "reject": "Rifiuta",
+    "leaveCommentTitle": "Lascia un commento (senza approvare o rifiutare)",
+    "yourNamePlaceholder": "Il tuo nome",
+    "yourCommentPlaceholder": "Il tuo commento",
+    "send": "Invia",
+    "noPreviewText": "Nessun testo di anteprima",
+    "untitledPost": "Post senza titolo"
+  },
+  "offline": {
+    "title": "Nessuna connessione a Internet",
+    "message": "Non è stato possibile caricare questa pagina. Controlla la connessione e riprova.",
+    "retry": "Riprova"
+  }
+}

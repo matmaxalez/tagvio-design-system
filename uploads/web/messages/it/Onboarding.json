@@ -1,0 +1,26 @@
+{
+  "welcome": {
+    "title": "Benvenuto in Tagv",
+    "body": "La tua area di lavoro <strong>{workspace}</strong> è pronta: configuriamo tutto insieme.",
+    "duration": "Richiede circa 2 minuti",
+    "start": "Inizia"
+  },
+  "skip": "Salta",
+  "social": {
+    "title": "Collega i tuoi account social",
+    "body": "Collega i tuoi profili social per pubblicare e programmare post su tutti i tuoi canali da un unico posto.",
+    "hint": "<strong>Suggerimento:</strong> puoi aggiungere altri account in qualsiasi momento dalle impostazioni.",
+    "connect": "Collega account"
+  },
+  "later": "Più tardi",
+  "team": {
+    "title": "Invita il tuo team",
+    "body": "Collabora con i tuoi colleghi. Invitali a collaborare su contenuti, approvazioni e programmazione.",
+    "invite": "Invita membri del team"
+  },
+  "done": {
+    "title": "È tutto pronto",
+    "body": "Tutto è pronto. Crea il tuo primo post e inizia a pubblicare sui tuoi canali.",
+    "createPost": "Crea il primo post"
+  }
+}

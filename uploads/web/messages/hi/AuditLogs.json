@@ -1,0 +1,39 @@
+{
+  "title": "ऑडिट लॉग",
+  "backToDashboard": "डैशबोर्ड",
+  "exportCsv": "CSV निर्यात करें",
+  "exporting": "निर्यात हो रहा है…",
+  "adminOnly": "केवल एडमिन",
+  "errorLoad": "ऑडिट लॉग लोड करने में विफल।",
+  "errorAccessDenied": "केवल वर्कस्पेस मालिक और एडमिन ऑडिट लॉग देख सकते हैं।",
+  "errorExport": "ऑडिट लॉग निर्यात करने में विफल।",
+  "filterByAction": "कार्रवाई के अनुसार फ़िल्टर करें",
+  "actionPlaceholder": "जैसे content_item.created",
+  "entityType": "एंटिटी प्रकार",
+  "allEntityTypes": "सभी एंटिटी प्रकार",
+  "apply": "लागू करें",
+  "clear": "साफ़ करें",
+  "totalEntries": "कुल {count} प्रविष्टियाँ",
+  "groups": {
+    "allActions": "सभी कार्रवाइयाँ",
+    "workspace": "वर्कस्पेस",
+    "members": "सदस्य",
+    "socialAccounts": "सोशल अकाउंट",
+    "content": "सामग्री",
+    "publishing": "प्रकाशन"
+  },
+  "emptyTitle": "कोई ऑडिट लॉग नहीं मिला",
+  "emptyDescription": "फ़िल्टर बदलकर देखें या कुछ कार्रवाइयाँ करने के बाद पुनः जाँचें।",
+  "th": {
+    "action": "कार्रवाई",
+    "entity": "एंटिटी",
+    "user": "उपयोगकर्ता",
+    "time": "समय"
+  },
+  "system": "सिस्टम",
+  "entityId": "एंटिटी ID",
+  "email": "ईमेल",
+  "before": "पहले",
+  "after": "बाद में",
+  "showing": "{total} में से {from}–{to} दिखाया जा रहा है"
+}

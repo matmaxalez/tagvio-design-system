@@ -1,0 +1,20 @@
+{
+  "menu": "Menu",
+  "dashboard": "Dashboard",
+  "contentStudio": "Content Studio",
+  "mediaLibrary": "Libreria multimediale",
+  "calendar": "Calendario",
+  "scheduler": "Pianificatore coda",
+  "analytics": "Analisi",
+  "competitors": "Concorrenti",
+  "comments": "Commenti",
+  "socialAccounts": "Account social",
+  "agency": "Agenzia",
+  "settings": "Impostazioni",
+  "approvals": "Approvazioni",
+  "auditLogs": "Registro di controllo",
+  "activeWorkspace": "Area di lavoro attiva:",
+  "openMenu": "Apri menu",
+  "logout": "Esci",
+  "loadingPanel": "Caricamento pannello…"
+}

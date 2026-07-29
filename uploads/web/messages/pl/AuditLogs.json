@@ -1,0 +1,39 @@
+{
+  "title": "Dziennik zdarzeń",
+  "backToDashboard": "Panel",
+  "exportCsv": "Eksportuj CSV",
+  "exporting": "Eksportowanie…",
+  "adminOnly": "Tylko administrator",
+  "errorLoad": "Nie udało się załadować dziennika zdarzeń.",
+  "errorAccessDenied": "Tylko właściciele i administratorzy przestrzeni roboczej mogą przeglądać dziennik zdarzeń.",
+  "errorExport": "Nie udało się wyeksportować dziennika zdarzeń.",
+  "filterByAction": "Filtruj według akcji",
+  "actionPlaceholder": "np. content_item.created",
+  "entityType": "Typ encji",
+  "allEntityTypes": "Wszystkie typy encji",
+  "apply": "Zastosuj",
+  "clear": "Wyczyść",
+  "totalEntries": "{count} wpisów łącznie",
+  "groups": {
+    "allActions": "Wszystkie akcje",
+    "workspace": "Przestrzeń robocza",
+    "members": "Członkowie",
+    "socialAccounts": "Konta społecznościowe",
+    "content": "Treści",
+    "publishing": "Publikacja"
+  },
+  "emptyTitle": "Nie znaleziono wpisów w dzienniku",
+  "emptyDescription": "Zmień filtry lub sprawdź ponownie po wykonaniu kilku działań.",
+  "th": {
+    "action": "Akcja",
+    "entity": "Encja",
+    "user": "Użytkownik",
+    "time": "Czas"
+  },
+  "system": "system",
+  "entityId": "ID encji",
+  "email": "E-mail",
+  "before": "Przed",
+  "after": "Po",
+  "showing": "Wyświetlanie {from}–{to} z {total}"
+}

@@ -1,0 +1,102 @@
+{
+  "title": "Dashboard",
+  "welcome": "Bentornato, {name}! Gestisci le tue pubblicazioni e le analisi in un unico posto.",
+  "loadingDashboard": "Caricamento dashboard...",
+  "errors": {
+    "loadFailed": "Impossibile caricare la dashboard. Riprova.",
+    "workspaceCreateFailed": "Impossibile creare l'area di lavoro.",
+    "inviteFailed": "Impossibile salvare l'invito.",
+    "roleUpdateFailed": "Impossibile aggiornare il ruolo del membro.",
+    "removeMemberFailed": "Impossibile rimuovere il membro.",
+    "retryFailed": "Impossibile ripetere la pubblicazione."
+  },
+  "setup": {
+    "welcomeTitle": "Benvenuto in Tagv!",
+    "welcomeSubtitle": "Crea la tua prima area di lavoro per iniziare a programmare i contenuti.",
+    "workspaceNameLabel": "Nome dell'area di lavoro",
+    "workspaceNamePlaceholder": "es. My Company",
+    "timezoneLabel": "Fuso orario predefinito",
+    "creating": "Creazione area di lavoro...",
+    "getStarted": "Inizia"
+  },
+  "quickActions": {
+    "contentStudio": "Content Studio",
+    "createPost": "Crea post",
+    "mediaLibrary": "Libreria multimediale",
+    "uploadFile": "Carica file",
+    "socialAccounts": "Account social",
+    "connectChannel": "Collega canale",
+    "publishingCalendar": "Calendario di pubblicazione",
+    "openCalendar": "Apri calendario"
+  },
+  "checklist": {
+    "heading": "Checklist per iniziare",
+    "hide": "Nascondi checklist",
+    "show": "Mostra checklist",
+    "done": "Completato",
+    "pending": "In sospeso",
+    "start": "Inizia",
+    "steps": {
+      "createWorkspace": "Crea area di lavoro",
+      "connectProfile": "Collega profilo",
+      "uploadMedia": "Carica media",
+      "draftVariant": "Crea variante bozza",
+      "schedulePost": "Programma post"
+    }
+  },
+  "failures": {
+    "heading": "Errori di pubblicazione attivi ({count})",
+    "failedAt": "Non riuscito il",
+    "retrying": "Nuovo tentativo...",
+    "queueDetails": "Dettagli della coda"
+  },
+  "queue": {
+    "heading": "Prossimi in coda",
+    "empty": "Nessuna pubblicazione in coda.",
+    "scheduleVariant": "Programma variante",
+    "colSchedule": "Programma",
+    "colTitle": "Titolo",
+    "colPlatform": "Piattaforma",
+    "colStatus": "Stato"
+  },
+  "media": {
+    "heading": "Caricamenti recenti",
+    "manage": "Gestisci media",
+    "empty": "Nessun media caricato.",
+    "upload": "Carica media",
+    "video": "VIDEO"
+  },
+  "profiles": {
+    "heading": "Profili collegati",
+    "manage": "Gestisci",
+    "empty": "Nessun account social collegato.",
+    "connect": "Collega profilo"
+  },
+  "team": {
+    "heading": "Impostazioni del team",
+    "noMembers": "Nessun membro caricato.",
+    "you": "(tu)",
+    "remove": "Rimuovi",
+    "inviteMember": "Invita membro",
+    "emailPlaceholder": "email@example.com",
+    "inviteRole": "Ruolo dell'invitato",
+    "savedMessage": "Invito salvato! Condividi questo link con l'utente per fargli accedere:",
+    "copyLink": "Copia link",
+    "inviting": "Invito in corso...",
+    "sendInvitation": "Invia invito"
+  },
+  "workspaces": {
+    "heading": "Aree di lavoro ({count})",
+    "newNameLabel": "Nome della nuova area di lavoro",
+    "newNamePlaceholder": "es. La mia prossima area di lavoro",
+    "timezoneLabel": "Fuso orario",
+    "creating": "Creazione...",
+    "create": "Crea area di lavoro"
+  },
+  "roles": {
+    "owner": "proprietario",
+    "admin": "amministratore",
+    "editor": "editor",
+    "viewer": "visualizzatore"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "title": "コメント",
+  "subtitle": "接続済みのYouTubeアカウントのコメントを確認して返信します。",
+  "connectedAccountsTitle": "接続済みYouTubeアカウント",
+  "noAccounts": "接続済みのYouTubeアカウントがありません。「ソーシャルアカウント」で接続してください。",
+  "syncing": "同期しています…",
+  "sync": "同期",
+  "syncSuccess": "{count, plural, =0 {コメントはありませんでした} other {#件のコメントを同期しました}}。",
+  "syncErrors": "（{count, plural, other {#件のエラー}}）",
+  "syncError": "コメントの同期に失敗しました。",
+  "suggestError": "返信の提案に失敗しました。",
+  "replySent": "返信を送信しました。",
+  "replyError": "返信の送信に失敗しました。",
+  "emptyTitle": "コメントはありません。",
+  "emptyHint": "上でYouTubeアカウントを同期してください。",
+  "yourReply": "あなたの返信:",
+  "replyPlaceholder": "返信を入力…",
+  "sending": "送信しています…",
+  "sendReply": "返信を送信",
+  "generating": "生成しています…",
+  "suggestReply": "AI: 返信を提案",
+  "sentimentTitle": "センチメント: {sentiment}",
+  "tabs": {
+    "all": "すべて",
+    "unread": "未読",
+    "read": "既読",
+    "replied": "返信済み"
+  },
+  "sentiment": {
+    "positive": "ポジティブ",
+    "negative": "ネガティブ",
+    "neutral": "中立"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "atLimit": "प्लान सीमा तक पहुँच गए: {label} ({used}/{limit})।",
+  "nearLimit": "प्लान सीमा के करीब: {label} ({used}/{limit})।",
+  "managePlan": "प्लान प्रबंधित करें",
+  "usage": {
+    "members": "टीम सदस्य",
+    "socialAccounts": "सोशल अकाउंट",
+    "storageMb": "स्टोरेज स्थान",
+    "aiGenerations": "AI जनरेशन",
+    "scheduledPosts": "शेड्यूल किए गए पोस्ट"
+  }
+}

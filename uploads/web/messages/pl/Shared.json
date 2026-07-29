@@ -1,0 +1,35 @@
+{
+  "calendar": {
+    "missingToken": "Brak tokenu udostępnionego kalendarza.",
+    "loadError": "Nie udało się wczytać udostępnionego kalendarza.",
+    "loading": "Wczytywanie udostępnionego kalendarza...",
+    "defaultWorkspace": "Udostępniony kalendarz",
+    "defaultShareName": "Recenzja klienta",
+    "intro": "Przejrzyj zaplanowane posty i zatwierdź treści oczekujące na akceptację.",
+    "passwordPlaceholder": "Hasło, jeśli wymagane",
+    "postApproved": "Post zatwierdzony.",
+    "postRejected": "Post odrzucony.",
+    "decisionFailed": "Nie udało się zapisać decyzji.",
+    "nameAndCommentRequired": "Podaj swoje imię i komentarz przed wysłaniem.",
+    "commentSubmitted": "Komentarz wysłany.",
+    "commentFailed": "Nie udało się wysłać komentarza.",
+    "scheduledPosts": "Zaplanowane posty",
+    "noScheduledPosts": "Brak zaplanowanych postów w tym udostępnionym widoku.",
+    "waitingApproval": "Oczekują na akceptację",
+    "noPendingApprovals": "Żaden post nie oczekuje na akceptację.",
+    "commentPlaceholder": "Opcjonalny komentarz do zatwierdzenia/odrzucenia",
+    "approve": "Zatwierdź",
+    "reject": "Odrzuć",
+    "leaveCommentTitle": "Zostaw komentarz (bez zatwierdzania ani odrzucania)",
+    "yourNamePlaceholder": "Twoje imię",
+    "yourCommentPlaceholder": "Twój komentarz",
+    "send": "Wyślij",
+    "noPreviewText": "Brak tekstu podglądu",
+    "untitledPost": "Post bez tytułu"
+  },
+  "offline": {
+    "title": "Brak połączenia z internetem",
+    "message": "Nie udało się wczytać tej strony. Sprawdź połączenie i spróbuj ponownie.",
+    "retry": "Spróbuj ponownie"
+  }
+}
