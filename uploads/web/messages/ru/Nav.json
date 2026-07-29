@@ -1,0 +1,20 @@
+{
+  "menu": "Меню",
+  "dashboard": "Панель",
+  "contentStudio": "Студия контента",
+  "mediaLibrary": "Медиатека",
+  "calendar": "Календарь",
+  "scheduler": "Планировщик очереди",
+  "analytics": "Аналитика",
+  "competitors": "Конкуренты",
+  "comments": "Комментарии",
+  "socialAccounts": "Аккаунты соцсетей",
+  "agency": "Агентство",
+  "settings": "Настройки",
+  "approvals": "Согласования",
+  "auditLogs": "Журнал аудита",
+  "activeWorkspace": "Активное рабочее пространство:",
+  "openMenu": "Открыть меню",
+  "logout": "Выйти",
+  "loadingPanel": "Загрузка панели…"
+}

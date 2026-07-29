@@ -1,0 +1,39 @@
+{
+  "title": "Audit-Protokoll",
+  "backToDashboard": "Dashboard",
+  "exportCsv": "CSV exportieren",
+  "exporting": "Wird exportiert…",
+  "adminOnly": "Nur Administratoren",
+  "errorLoad": "Audit-Protokoll konnte nicht geladen werden.",
+  "errorAccessDenied": "Nur Workspace-Inhaber und Administratoren können das Audit-Protokoll ansehen.",
+  "errorExport": "Audit-Protokoll konnte nicht exportiert werden.",
+  "filterByAction": "Nach Aktion filtern",
+  "actionPlaceholder": "z. B. content_item.created",
+  "entityType": "Entitätstyp",
+  "allEntityTypes": "Alle Entitätstypen",
+  "apply": "Anwenden",
+  "clear": "Zurücksetzen",
+  "totalEntries": "{count} Einträge insgesamt",
+  "groups": {
+    "allActions": "Alle Aktionen",
+    "workspace": "Workspace",
+    "members": "Mitglieder",
+    "socialAccounts": "Social-Media-Konten",
+    "content": "Inhalte",
+    "publishing": "Veröffentlichung"
+  },
+  "emptyTitle": "Keine Audit-Einträge gefunden",
+  "emptyDescription": "Ändere die Filter oder schau später wieder vorbei, nachdem einige Aktionen ausgeführt wurden.",
+  "th": {
+    "action": "Aktion",
+    "entity": "Entität",
+    "user": "Benutzer",
+    "time": "Zeit"
+  },
+  "system": "System",
+  "entityId": "Entitäts-ID",
+  "email": "E-Mail",
+  "before": "Vorher",
+  "after": "Nachher",
+  "showing": "{from}–{to} von {total} werden angezeigt"
+}

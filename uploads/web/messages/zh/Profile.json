@@ -1,0 +1,18 @@
+{
+  "pageTitle": "您的资料",
+  "pageDescription": "管理您的个人信息、密码和账号安全设置。",
+  "loading": "正在加载资料…",
+  "profileCardTitle": "资料详情",
+  "emailLabel": "电子邮件地址（无法更改）",
+  "nameLabel": "全名 / 姓名",
+  "profileSuccess": "资料详情更新成功。",
+  "updateError": "更新资料失败。",
+  "saveChanges": "保存更改",
+  "changePassword": "更改密码",
+  "currentPasswordLabel": "当前密码",
+  "newPasswordLabel": "新密码",
+  "confirmPasswordLabel": "确认新密码",
+  "passwordMismatch": "新密码不一致。",
+  "passwordChangeError": "更改密码失败。",
+  "passwordSuccess": "密码更改成功。"
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Comments",
+  "subtitle": "Review and reply to comments from your connected YouTube accounts.",
+  "connectedAccountsTitle": "Connected YouTube accounts",
+  "noAccounts": "No connected YouTube accounts. Connect one under \"Social Accounts\".",
+  "syncing": "Syncing…",
+  "sync": "Sync",
+  "syncSuccess": "Synced {count, plural, =0 {no comments} one {# comment} other {# comments}}.",
+  "syncErrors": "({count, plural, one {# error} other {# errors}})",
+  "syncError": "Failed to sync comments.",
+  "suggestError": "Failed to suggest a reply.",
+  "replySent": "Reply sent.",
+  "replyError": "Failed to send reply.",
+  "emptyTitle": "No comments.",
+  "emptyHint": "Sync a YouTube account above.",
+  "yourReply": "Your reply:",
+  "replyPlaceholder": "Write a reply…",
+  "sending": "Sending…",
+  "sendReply": "Send reply",
+  "generating": "Generating…",
+  "suggestReply": "AI: Suggest reply",
+  "sentimentTitle": "Sentiment: {sentiment}",
+  "tabs": {
+    "all": "All",
+    "unread": "Unread",
+    "read": "Read",
+    "replied": "Replied"
+  },
+  "sentiment": {
+    "positive": "positive",
+    "negative": "negative",
+    "neutral": "neutral"
+  }
+}

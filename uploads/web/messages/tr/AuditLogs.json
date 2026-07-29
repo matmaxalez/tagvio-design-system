@@ -1,0 +1,39 @@
+{
+  "title": "Denetim Kayıtları",
+  "backToDashboard": "Panel",
+  "exportCsv": "CSV Dışa Aktar",
+  "exporting": "Dışa aktarılıyor…",
+  "adminOnly": "Yalnızca yönetici",
+  "errorLoad": "Denetim kayıtları yüklenemedi.",
+  "errorAccessDenied": "Denetim kayıtlarını yalnızca çalışma alanı sahipleri ve yöneticiler görüntüleyebilir.",
+  "errorExport": "Denetim kayıtları dışa aktarılamadı.",
+  "filterByAction": "Eyleme göre filtrele",
+  "actionPlaceholder": "örn. content_item.created",
+  "entityType": "Varlık türü",
+  "allEntityTypes": "Tüm varlık türleri",
+  "apply": "Uygula",
+  "clear": "Temizle",
+  "totalEntries": "Toplam {count} kayıt",
+  "groups": {
+    "allActions": "Tüm eylemler",
+    "workspace": "Çalışma alanı",
+    "members": "Üyeler",
+    "socialAccounts": "Sosyal Hesaplar",
+    "content": "İçerik",
+    "publishing": "Yayınlama"
+  },
+  "emptyTitle": "Denetim kaydı bulunamadı",
+  "emptyDescription": "Filtreleri değiştirmeyi deneyin veya bazı eylemler gerçekleştirdikten sonra tekrar kontrol edin.",
+  "th": {
+    "action": "Eylem",
+    "entity": "Varlık",
+    "user": "Kullanıcı",
+    "time": "Zaman"
+  },
+  "system": "sistem",
+  "entityId": "Varlık kimliği",
+  "email": "E-posta",
+  "before": "Önce",
+  "after": "Sonra",
+  "showing": "{total} kaydın {from}–{to} arası gösteriliyor"
+}

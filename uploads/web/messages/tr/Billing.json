@@ -1,0 +1,12 @@
+{
+  "atLimit": "Plan sınırına ulaşıldı: {label} ({used}/{limit}).",
+  "nearLimit": "Plan sınırına yaklaşılıyor: {label} ({used}/{limit}).",
+  "managePlan": "Planı yönet",
+  "usage": {
+    "members": "ekip üyeleri",
+    "socialAccounts": "sosyal hesaplar",
+    "storageMb": "depolama alanı",
+    "aiGenerations": "yapay zeka üretimleri",
+    "scheduledPosts": "zamanlanmış gönderiler"
+  }
+}

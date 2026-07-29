@@ -1,0 +1,20 @@
+{
+  "menu": "菜单",
+  "dashboard": "仪表板",
+  "contentStudio": "内容工作室",
+  "mediaLibrary": "媒体库",
+  "calendar": "日历",
+  "scheduler": "队列规划器",
+  "analytics": "分析",
+  "competitors": "竞争对手",
+  "comments": "评论",
+  "socialAccounts": "社交账号",
+  "agency": "代理",
+  "settings": "设置",
+  "approvals": "审批",
+  "auditLogs": "审计日志",
+  "activeWorkspace": "活动工作区：",
+  "openMenu": "打开菜单",
+  "logout": "退出登录",
+  "loadingPanel": "正在加载面板…"
+}

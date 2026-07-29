@@ -1,0 +1,102 @@
+{
+  "title": "仪表板",
+  "welcome": "欢迎回来，{name}！在一个地方管理您的发布内容和分析数据。",
+  "loadingDashboard": "正在加载仪表板...",
+  "errors": {
+    "loadFailed": "加载仪表板失败。请重试。",
+    "workspaceCreateFailed": "无法创建工作区。",
+    "inviteFailed": "无法保存邀请。",
+    "roleUpdateFailed": "无法更新成员角色。",
+    "removeMemberFailed": "无法移除成员。",
+    "retryFailed": "重试发布失败。"
+  },
+  "setup": {
+    "welcomeTitle": "欢迎使用 Tagv！",
+    "welcomeSubtitle": "创建您的第一个工作区，开始为内容排期。",
+    "workspaceNameLabel": "工作区名称",
+    "workspaceNamePlaceholder": "例如 My Company",
+    "timezoneLabel": "默认时区",
+    "creating": "正在创建工作区...",
+    "getStarted": "开始使用"
+  },
+  "quickActions": {
+    "contentStudio": "内容工作室",
+    "createPost": "创建帖子",
+    "mediaLibrary": "媒体库",
+    "uploadFile": "上传文件",
+    "socialAccounts": "社交账号",
+    "connectChannel": "连接渠道",
+    "publishingCalendar": "发布日历",
+    "openCalendar": "打开日历"
+  },
+  "checklist": {
+    "heading": "入门清单",
+    "hide": "隐藏清单",
+    "show": "显示清单",
+    "done": "已完成",
+    "pending": "待处理",
+    "start": "开始",
+    "steps": {
+      "createWorkspace": "创建工作区",
+      "connectProfile": "连接资料",
+      "uploadMedia": "上传媒体",
+      "draftVariant": "起草变体",
+      "schedulePost": "排期帖子"
+    }
+  },
+  "failures": {
+    "heading": "当前发布失败（{count}）",
+    "failedAt": "失败于",
+    "retrying": "正在重试...",
+    "queueDetails": "队列详情"
+  },
+  "queue": {
+    "heading": "即将发布的队列",
+    "empty": "没有即将发布的队列内容。",
+    "scheduleVariant": "排期变体",
+    "colSchedule": "排期",
+    "colTitle": "标题",
+    "colPlatform": "平台",
+    "colStatus": "状态"
+  },
+  "media": {
+    "heading": "最近上传",
+    "manage": "管理媒体",
+    "empty": "尚未上传媒体。",
+    "upload": "上传媒体",
+    "video": "视频"
+  },
+  "profiles": {
+    "heading": "已连接的资料",
+    "manage": "管理",
+    "empty": "尚未连接社交账号。",
+    "connect": "连接资料"
+  },
+  "team": {
+    "heading": "团队设置",
+    "noMembers": "未加载成员。",
+    "you": "（您）",
+    "remove": "移除",
+    "inviteMember": "邀请成员",
+    "emailPlaceholder": "email@example.com",
+    "inviteRole": "邀请角色",
+    "savedMessage": "邀请已保存！将此链接分享给用户，让他们加入：",
+    "copyLink": "复制链接",
+    "inviting": "正在邀请...",
+    "sendInvitation": "发送邀请"
+  },
+  "workspaces": {
+    "heading": "工作区（{count}）",
+    "newNameLabel": "新工作区名称",
+    "newNamePlaceholder": "例如 我的下一个工作区",
+    "timezoneLabel": "时区",
+    "creating": "正在创建...",
+    "create": "创建工作区"
+  },
+  "roles": {
+    "owner": "所有者",
+    "admin": "管理员",
+    "editor": "编辑",
+    "viewer": "查看者"
+  }
+}

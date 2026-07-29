@@ -1,0 +1,39 @@
+{
+  "title": "Журнал аудита",
+  "backToDashboard": "Панель",
+  "exportCsv": "Экспорт в CSV",
+  "exporting": "Экспорт…",
+  "adminOnly": "Только для администраторов",
+  "errorLoad": "Не удалось загрузить журнал аудита.",
+  "errorAccessDenied": "Просматривать журнал аудита могут только владельцы и администраторы рабочего пространства.",
+  "errorExport": "Не удалось экспортировать журнал аудита.",
+  "filterByAction": "Фильтр по действию",
+  "actionPlaceholder": "напр. content_item.created",
+  "entityType": "Тип сущности",
+  "allEntityTypes": "Все типы сущностей",
+  "apply": "Применить",
+  "clear": "Очистить",
+  "totalEntries": "Всего записей: {count}",
+  "groups": {
+    "allActions": "Все действия",
+    "workspace": "Рабочее пространство",
+    "members": "Участники",
+    "socialAccounts": "Аккаунты соцсетей",
+    "content": "Контент",
+    "publishing": "Публикация"
+  },
+  "emptyTitle": "Записи аудита не найдены",
+  "emptyDescription": "Попробуйте изменить фильтры или зайдите позже, выполнив несколько действий.",
+  "th": {
+    "action": "Действие",
+    "entity": "Сущность",
+    "user": "Пользователь",
+    "time": "Время"
+  },
+  "system": "система",
+  "entityId": "ID сущности",
+  "email": "Email",
+  "before": "До",
+  "after": "После",
+  "showing": "Показаны {from}–{to} из {total}"
+}

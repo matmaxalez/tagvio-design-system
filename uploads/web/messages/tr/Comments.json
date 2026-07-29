@@ -1,0 +1,34 @@
+{
+  "title": "Yorumlar",
+  "subtitle": "Bağlı YouTube hesaplarınızdan gelen yorumları inceleyin ve yanıtlayın.",
+  "connectedAccountsTitle": "Bağlı YouTube hesapları",
+  "noAccounts": "Bağlı YouTube hesabı yok. \"Sosyal Hesaplar\" bölümünden bir tane bağlayın.",
+  "syncing": "Eşitleniyor…",
+  "sync": "Eşitle",
+  "syncSuccess": "{count, plural, =0 {yorum eşitlenmedi} other {# yorum}} eşitlendi.",
+  "syncErrors": "({count, plural, other {# hata}})",
+  "syncError": "Yorumlar eşitlenemedi.",
+  "suggestError": "Yanıt önerisi oluşturulamadı.",
+  "replySent": "Yanıt gönderildi.",
+  "replyError": "Yanıt gönderilemedi.",
+  "emptyTitle": "Yorum yok.",
+  "emptyHint": "Yukarıdan bir YouTube hesabı eşitleyin.",
+  "yourReply": "Yanıtınız:",
+  "replyPlaceholder": "Bir yanıt yazın…",
+  "sending": "Gönderiliyor…",
+  "sendReply": "Yanıt gönder",
+  "generating": "Oluşturuluyor…",
+  "suggestReply": "Yapay zeka: Yanıt öner",
+  "sentimentTitle": "Duygu: {sentiment}",
+  "tabs": {
+    "all": "Tümü",
+    "unread": "Okunmamış",
+    "read": "Okunmuş",
+    "replied": "Yanıtlanmış"
+  },
+  "sentiment": {
+    "positive": "olumlu",
+    "negative": "olumsuz",
+    "neutral": "nötr"
+  }
+}

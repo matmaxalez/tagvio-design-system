@@ -1,0 +1,102 @@
+{
+  "title": "Panel",
+  "welcome": "Tekrar hoş geldiniz, {name}! Yayınlarınızı ve analizlerinizi tek bir yerden yönetin.",
+  "loadingDashboard": "Panel yükleniyor...",
+  "errors": {
+    "loadFailed": "Panel yüklenemedi. Lütfen tekrar deneyin.",
+    "workspaceCreateFailed": "Çalışma alanı oluşturulamadı.",
+    "inviteFailed": "Davet kaydedilemedi.",
+    "roleUpdateFailed": "Üye rolü güncellenemedi.",
+    "removeMemberFailed": "Üye kaldırılamadı.",
+    "retryFailed": "Yayın yeniden denenemedi."
+  },
+  "setup": {
+    "welcomeTitle": "Tagv'a hoş geldiniz!",
+    "welcomeSubtitle": "İçerik zamanlamaya başlamak için ilk çalışma alanınızı oluşturun.",
+    "workspaceNameLabel": "Çalışma Alanı Adı",
+    "workspaceNamePlaceholder": "örn. My Company",
+    "timezoneLabel": "Varsayılan Saat Dilimi",
+    "creating": "Çalışma Alanı Oluşturuluyor...",
+    "getStarted": "Başla"
+  },
+  "quickActions": {
+    "contentStudio": "İçerik Stüdyosu",
+    "createPost": "Gönderi Oluştur",
+    "mediaLibrary": "Medya Kütüphanesi",
+    "uploadFile": "Dosya Yükle",
+    "socialAccounts": "Sosyal Hesaplar",
+    "connectChannel": "Kanal Bağla",
+    "publishingCalendar": "Yayın Takvimi",
+    "openCalendar": "Takvimi Aç"
+  },
+  "checklist": {
+    "heading": "Başlangıç Kontrol Listesi",
+    "hide": "Kontrol Listesini Gizle",
+    "show": "Kontrol Listesini Göster",
+    "done": "Tamamlandı",
+    "pending": "Beklemede",
+    "start": "Başla",
+    "steps": {
+      "createWorkspace": "Çalışma alanı oluştur",
+      "connectProfile": "Profil bağla",
+      "uploadMedia": "Medya yükle",
+      "draftVariant": "Taslak varyant",
+      "schedulePost": "Gönderi zamanla"
+    }
+  },
+  "failures": {
+    "heading": "Etkin Yayın Hataları ({count})",
+    "failedAt": "Hata zamanı",
+    "retrying": "Yeniden deneniyor...",
+    "queueDetails": "Sıra Ayrıntıları"
+  },
+  "queue": {
+    "heading": "Yaklaşan Sıra",
+    "empty": "Sırada yaklaşan yayın yok.",
+    "scheduleVariant": "Varyantı Zamanla",
+    "colSchedule": "Zamanlama",
+    "colTitle": "Başlık",
+    "colPlatform": "Platform",
+    "colStatus": "Durum"
+  },
+  "media": {
+    "heading": "Son Yüklemeler",
+    "manage": "Medyayı Yönet",
+    "empty": "Henüz medya yüklenmedi.",
+    "upload": "Medya Yükle",
+    "video": "VİDEO"
+  },
+  "profiles": {
+    "heading": "Bağlı Profiller",
+    "manage": "Yönet",
+    "empty": "Bağlı sosyal hesap yok.",
+    "connect": "Profil bağla"
+  },
+  "team": {
+    "heading": "Ekip Ayarları",
+    "noMembers": "Yüklenmiş üye yok.",
+    "you": "(siz)",
+    "remove": "Kaldır",
+    "inviteMember": "Üye Davet Et",
+    "emailPlaceholder": "email@example.com",
+    "inviteRole": "Davet Rolü",
+    "savedMessage": "Davet kaydedildi! Kullanıcının katılabilmesi için bu bağlantıyı onunla paylaşın:",
+    "copyLink": "Bağlantıyı Kopyala",
+    "inviting": "Davet ediliyor...",
+    "sendInvitation": "Davet Gönder"
+  },
+  "workspaces": {
+    "heading": "Çalışma Alanları ({count})",
+    "newNameLabel": "Yeni Çalışma Alanı Adı",
+    "newNamePlaceholder": "örn. Sonraki Çalışma Alanım",
+    "timezoneLabel": "Saat Dilimi",
+    "creating": "Oluşturuluyor...",
+    "create": "Çalışma Alanı Oluştur"
+  },
+  "roles": {
+    "owner": "sahip",
+    "admin": "yönetici",
+    "editor": "editör",
+    "viewer": "görüntüleyici"
+  }
+}

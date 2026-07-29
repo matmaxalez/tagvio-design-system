@@ -1,0 +1,39 @@
+{
+  "title": "审计日志",
+  "backToDashboard": "仪表板",
+  "exportCsv": "导出 CSV",
+  "exporting": "正在导出…",
+  "adminOnly": "仅限管理员",
+  "errorLoad": "加载审计日志失败。",
+  "errorAccessDenied": "只有工作区所有者和管理员才能查看审计日志。",
+  "errorExport": "导出审计日志失败。",
+  "filterByAction": "按操作筛选",
+  "actionPlaceholder": "例如 content_item.created",
+  "entityType": "实体类型",
+  "allEntityTypes": "所有实体类型",
+  "apply": "应用",
+  "clear": "清除",
+  "totalEntries": "共 {count} 条记录",
+  "groups": {
+    "allActions": "所有操作",
+    "workspace": "工作区",
+    "members": "成员",
+    "socialAccounts": "社交账号",
+    "content": "内容",
+    "publishing": "发布"
+  },
+  "emptyTitle": "未找到审计日志",
+  "emptyDescription": "尝试更改筛选条件，或在执行一些操作后再回来查看。",
+  "th": {
+    "action": "操作",
+    "entity": "实体",
+    "user": "用户",
+    "time": "时间"
+  },
+  "system": "系统",
+  "entityId": "实体 ID",
+  "email": "电子邮件",
+  "before": "之前",
+  "after": "之后",
+  "showing": "显示第 {from}–{to} 条，共 {total} 条"
+}

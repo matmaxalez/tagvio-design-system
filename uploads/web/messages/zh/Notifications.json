@@ -1,0 +1,19 @@
+{
+  "title": "通知",
+  "markAllRead": "全部标为已读",
+  "clearRead": "清除已读",
+  "empty": "没有通知",
+  "markRead": "标为已读",
+  "push": {
+    "title": "推送通知",
+    "description": "即使 Tagv 未打开，也能收到重要活动的通知。",
+    "enabled": "推送通知已启用",
+    "disabled": "推送通知已禁用",
+    "enable": "启用",
+    "disable": "禁用",
+    "notConfigured": "推送通知尚未配置。",
+    "permissionDenied": "通知权限已被拒绝。",
+    "enableFailed": "启用推送通知失败。",
+    "disableFailed": "禁用推送通知失败。"
+  }
+}

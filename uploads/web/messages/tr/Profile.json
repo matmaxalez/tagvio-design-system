@@ -1,0 +1,18 @@
+{
+  "pageTitle": "Profiliniz",
+  "pageDescription": "Kişisel bilgilerinizi, parolanızı ve hesap güvenliği ayarlarınızı yönetin.",
+  "loading": "Profil yükleniyor…",
+  "profileCardTitle": "Profil ayrıntıları",
+  "emailLabel": "E-posta adresi (değiştirilemez)",
+  "nameLabel": "Ad soyad / Ad",
+  "profileSuccess": "Profil ayrıntıları başarıyla güncellendi.",
+  "updateError": "Profil güncellenemedi.",
+  "saveChanges": "Değişiklikleri kaydet",
+  "changePassword": "Parolayı değiştir",
+  "currentPasswordLabel": "Mevcut parola",
+  "newPasswordLabel": "Yeni parola",
+  "confirmPasswordLabel": "Yeni parolayı onayla",
+  "passwordMismatch": "Yeni parolalar eşleşmiyor.",
+  "passwordChangeError": "Parola değiştirilemedi.",
+  "passwordSuccess": "Parola başarıyla değiştirildi."
+}
