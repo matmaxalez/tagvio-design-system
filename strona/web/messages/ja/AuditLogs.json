@@ -1,0 +1,39 @@
+{
+  "title": "監査ログ",
+  "backToDashboard": "ダッシュボード",
+  "exportCsv": "CSVをエクスポート",
+  "exporting": "エクスポートしています…",
+  "adminOnly": "管理者のみ",
+  "errorLoad": "監査ログの読み込みに失敗しました。",
+  "errorAccessDenied": "監査ログを表示できるのはワークスペースのオーナーと管理者のみです。",
+  "errorExport": "監査ログのエクスポートに失敗しました。",
+  "filterByAction": "アクションで絞り込み",
+  "actionPlaceholder": "例: content_item.created",
+  "entityType": "エンティティタイプ",
+  "allEntityTypes": "すべてのエンティティタイプ",
+  "apply": "適用",
+  "clear": "クリア",
+  "totalEntries": "合計{count}件のエントリ",
+  "groups": {
+    "allActions": "すべてのアクション",
+    "workspace": "ワークスペース",
+    "members": "メンバー",
+    "socialAccounts": "ソーシャルアカウント",
+    "content": "コンテンツ",
+    "publishing": "公開"
+  },
+  "emptyTitle": "監査ログが見つかりません",
+  "emptyDescription": "フィルターを変更するか、いくつかの操作を実行してから再度確認してください。",
+  "th": {
+    "action": "アクション",
+    "entity": "エンティティ",
+    "user": "ユーザー",
+    "time": "時刻"
+  },
+  "system": "システム",
+  "entityId": "エンティティID",
+  "email": "メールアドレス",
+  "before": "変更前",
+  "after": "変更後",
+  "showing": "{total}件中 {from}〜{to} を表示"
+}

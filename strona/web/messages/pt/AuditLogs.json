@@ -1,0 +1,39 @@
+{
+  "title": "Registos de auditoria",
+  "backToDashboard": "Painel",
+  "exportCsv": "Exportar CSV",
+  "exporting": "A exportar…",
+  "adminOnly": "Apenas administradores",
+  "errorLoad": "Falha ao carregar os registos de auditoria.",
+  "errorAccessDenied": "Apenas os proprietários e administradores do espaço de trabalho podem ver os registos de auditoria.",
+  "errorExport": "Falha ao exportar os registos de auditoria.",
+  "filterByAction": "Filtrar por ação",
+  "actionPlaceholder": "ex.: content_item.created",
+  "entityType": "Tipo de entidade",
+  "allEntityTypes": "Todos os tipos de entidade",
+  "apply": "Aplicar",
+  "clear": "Limpar",
+  "totalEntries": "{count} entradas no total",
+  "groups": {
+    "allActions": "Todas as ações",
+    "workspace": "Espaço de trabalho",
+    "members": "Membros",
+    "socialAccounts": "Contas de redes sociais",
+    "content": "Conteúdo",
+    "publishing": "Publicação"
+  },
+  "emptyTitle": "Não foram encontrados registos de auditoria",
+  "emptyDescription": "Experimente alterar os filtros ou volte mais tarde depois de realizar algumas ações.",
+  "th": {
+    "action": "Ação",
+    "entity": "Entidade",
+    "user": "Utilizador",
+    "time": "Hora"
+  },
+  "system": "sistema",
+  "entityId": "ID da entidade",
+  "email": "Email",
+  "before": "Antes",
+  "after": "Depois",
+  "showing": "A mostrar {from}–{to} de {total}"
+}

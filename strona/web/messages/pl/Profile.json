@@ -1,0 +1,18 @@
+{
+  "pageTitle": "Twój profil",
+  "pageDescription": "Zarządzaj swoimi danymi osobowymi, hasłem i ustawieniami bezpieczeństwa konta.",
+  "loading": "Wczytywanie profilu…",
+  "profileCardTitle": "Dane profilowe",
+  "emailLabel": "Adres email (brak możliwości zmiany)",
+  "nameLabel": "Imię i nazwisko / Nazwa",
+  "profileSuccess": "Pomyślnie zaktualizowano dane profilowe.",
+  "updateError": "Nie udało się zaktualizować profilu.",
+  "saveChanges": "Zapisz zmiany",
+  "changePassword": "Zmień hasło",
+  "currentPasswordLabel": "Obecne hasło",
+  "newPasswordLabel": "Nowe hasło",
+  "confirmPasswordLabel": "Potwierdź nowe hasło",
+  "passwordMismatch": "Nowe hasła nie są identyczne.",
+  "passwordChangeError": "Błąd zmiany hasła.",
+  "passwordSuccess": "Hasło zostało pomyślnie zmienione."
+}

@@ -1,0 +1,35 @@
+{
+  "calendar": {
+    "missingToken": "Token do calendário partilhado em falta.",
+    "loadError": "Não foi possível carregar o calendário partilhado.",
+    "loading": "A carregar o calendário partilhado...",
+    "defaultWorkspace": "Calendário partilhado",
+    "defaultShareName": "Revisão do cliente",
+    "intro": "Reveja as publicações agendadas e aprove o conteúdo pendente.",
+    "passwordPlaceholder": "Palavra-passe, se necessária",
+    "postApproved": "Publicação aprovada.",
+    "postRejected": "Publicação rejeitada.",
+    "decisionFailed": "A decisão falhou.",
+    "nameAndCommentRequired": "Introduza o seu nome e um comentário antes de submeter.",
+    "commentSubmitted": "Comentário submetido.",
+    "commentFailed": "O comentário falhou.",
+    "scheduledPosts": "Publicações agendadas",
+    "noScheduledPosts": "Não há publicações agendadas disponíveis nesta vista partilhada.",
+    "waitingApproval": "A aguardar aprovação",
+    "noPendingApprovals": "Não há publicações a aguardar aprovação.",
+    "commentPlaceholder": "Comentário opcional para aprovar/rejeitar",
+    "approve": "Aprovar",
+    "reject": "Rejeitar",
+    "leaveCommentTitle": "Deixar um comentário (sem aprovar ou rejeitar)",
+    "yourNamePlaceholder": "O seu nome",
+    "yourCommentPlaceholder": "O seu comentário",
+    "send": "Enviar",
+    "noPreviewText": "Sem texto de pré-visualização",
+    "untitledPost": "Publicação sem título"
+  },
+  "offline": {
+    "title": "Sem ligação à Internet",
+    "message": "Não foi possível carregar esta página. Verifique a sua ligação e tente novamente.",
+    "retry": "Tentar novamente"
+  }
+}

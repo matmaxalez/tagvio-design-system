@@ -1,0 +1,19 @@
+{
+  "title": "Powiadomienia",
+  "markAllRead": "Oznacz wszystkie jako przeczytane",
+  "clearRead": "Wyczyść przeczytane",
+  "empty": "Brak powiadomień",
+  "markRead": "Oznacz jako przeczytane",
+  "push": {
+    "title": "Powiadomienia push",
+    "description": "Otrzymuj powiadomienia o ważnych działaniach, nawet gdy Tagv jest zamknięty.",
+    "enabled": "Powiadomienia push włączone",
+    "disabled": "Powiadomienia push wyłączone",
+    "enable": "Włącz",
+    "disable": "Wyłącz",
+    "notConfigured": "Powiadomienia push nie są skonfigurowane.",
+    "permissionDenied": "Odmówiono zgody na powiadomienia.",
+    "enableFailed": "Nie udało się włączyć powiadomień push.",
+    "disableFailed": "Nie udało się wyłączyć powiadomień push."
+  }
+}

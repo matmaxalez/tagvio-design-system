@@ -1,0 +1,39 @@
+{
+  "title": "Registri di controllo",
+  "backToDashboard": "Dashboard",
+  "exportCsv": "Esporta CSV",
+  "exporting": "Esportazione…",
+  "adminOnly": "Solo amministratori",
+  "errorLoad": "Impossibile caricare i registri di controllo.",
+  "errorAccessDenied": "Solo i proprietari e gli amministratori dell'area di lavoro possono visualizzare i registri di controllo.",
+  "errorExport": "Impossibile esportare i registri di controllo.",
+  "filterByAction": "Filtra per azione",
+  "actionPlaceholder": "es. content_item.created",
+  "entityType": "Tipo di entità",
+  "allEntityTypes": "Tutti i tipi di entità",
+  "apply": "Applica",
+  "clear": "Cancella",
+  "totalEntries": "{count} voci totali",
+  "groups": {
+    "allActions": "Tutte le azioni",
+    "workspace": "Area di lavoro",
+    "members": "Membri",
+    "socialAccounts": "Account social",
+    "content": "Contenuti",
+    "publishing": "Pubblicazione"
+  },
+  "emptyTitle": "Nessun registro di controllo trovato",
+  "emptyDescription": "Prova a modificare i filtri o ricontrolla dopo aver eseguito alcune azioni.",
+  "th": {
+    "action": "Azione",
+    "entity": "Entità",
+    "user": "Utente",
+    "time": "Ora"
+  },
+  "system": "sistema",
+  "entityId": "ID entità",
+  "email": "Email",
+  "before": "Prima",
+  "after": "Dopo",
+  "showing": "Visualizzati {from}–{to} di {total}"
+}

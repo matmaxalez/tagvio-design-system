@@ -1,0 +1,34 @@
+{
+  "title": "Komentarze",
+  "subtitle": "Przeglądaj i odpowiadaj na komentarze z połączonych kont YouTube.",
+  "connectedAccountsTitle": "Połączone konta YouTube",
+  "noAccounts": "Brak podłączonych kont YouTube. Połącz konto w sekcji „Konta społecznościowe”.",
+  "syncing": "Synchronizacja…",
+  "sync": "Synchronizuj",
+  "syncSuccess": "Zsynchronizowano {count, plural, =0 {brak komentarzy} one {# komentarz} few {# komentarze} many {# komentarzy} other {# komentarza}}.",
+  "syncErrors": "({count, plural, one {# błąd} few {# błędy} many {# błędów} other {# błędu}})",
+  "syncError": "Nie udało się zsynchronizować komentarzy.",
+  "suggestError": "Nie udało się zasugerować odpowiedzi.",
+  "replySent": "Odpowiedź wysłana.",
+  "replyError": "Nie udało się wysłać odpowiedzi.",
+  "emptyTitle": "Brak komentarzy.",
+  "emptyHint": "Zsynchronizuj konto YouTube powyżej.",
+  "yourReply": "Twoja odpowiedź:",
+  "replyPlaceholder": "Napisz odpowiedź…",
+  "sending": "Wysyłanie…",
+  "sendReply": "Wyślij odpowiedź",
+  "generating": "Generowanie…",
+  "suggestReply": "AI: Zasugeruj odpowiedź",
+  "sentimentTitle": "Sentyment: {sentiment}",
+  "tabs": {
+    "all": "Wszystkie",
+    "unread": "Nieprzeczytane",
+    "read": "Przeczytane",
+    "replied": "Odpowiedziane"
+  },
+  "sentiment": {
+    "positive": "pozytywny",
+    "negative": "negatywny",
+    "neutral": "neutralny"
+  }
+}

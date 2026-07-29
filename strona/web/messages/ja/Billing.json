@@ -1,0 +1,12 @@
+{
+  "atLimit": "プランの制限に達しました: {label} ({used}/{limit})。",
+  "nearLimit": "プランの制限に近づいています: {label} ({used}/{limit})。",
+  "managePlan": "プランを管理",
+  "usage": {
+    "members": "チームメンバー",
+    "socialAccounts": "ソーシャルアカウント",
+    "storageMb": "ストレージ容量",
+    "aiGenerations": "AI生成",
+    "scheduledPosts": "予約済み投稿"
+  }
+}

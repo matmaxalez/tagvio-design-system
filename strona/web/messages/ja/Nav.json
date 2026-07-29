@@ -1,0 +1,20 @@
+{
+  "menu": "メニュー",
+  "dashboard": "ダッシュボード",
+  "contentStudio": "コンテンツスタジオ",
+  "mediaLibrary": "メディアライブラリ",
+  "calendar": "カレンダー",
+  "scheduler": "キュープランナー",
+  "analytics": "分析",
+  "competitors": "競合",
+  "comments": "コメント",
+  "socialAccounts": "ソーシャルアカウント",
+  "agency": "エージェンシー",
+  "settings": "設定",
+  "approvals": "承認",
+  "auditLogs": "監査ログ",
+  "activeWorkspace": "アクティブなワークスペース:",
+  "openMenu": "メニューを開く",
+  "logout": "ログアウト",
+  "loadingPanel": "パネルを読み込み中…"
+}

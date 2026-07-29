@@ -1,0 +1,18 @@
+{
+  "pageTitle": "O seu perfil",
+  "pageDescription": "Faça a gestão das suas informações pessoais, palavra-passe e definições de segurança da conta.",
+  "loading": "A carregar o perfil…",
+  "profileCardTitle": "Detalhes do perfil",
+  "emailLabel": "Endereço de email (não pode ser alterado)",
+  "nameLabel": "Nome completo / Nome",
+  "profileSuccess": "Detalhes do perfil atualizados com êxito.",
+  "updateError": "Falha ao atualizar o perfil.",
+  "saveChanges": "Guardar alterações",
+  "changePassword": "Alterar palavra-passe",
+  "currentPasswordLabel": "Palavra-passe atual",
+  "newPasswordLabel": "Nova palavra-passe",
+  "confirmPasswordLabel": "Confirmar nova palavra-passe",
+  "passwordMismatch": "As novas palavras-passe não coincidem.",
+  "passwordChangeError": "Falha ao alterar a palavra-passe.",
+  "passwordSuccess": "Palavra-passe alterada com êxito."
+}

@@ -1,0 +1,102 @@
+{
+  "title": "ダッシュボード",
+  "welcome": "おかえりなさい、{name}さん！ 投稿と分析を一か所で管理しましょう。",
+  "loadingDashboard": "ダッシュボードを読み込み中...",
+  "errors": {
+    "loadFailed": "ダッシュボードの読み込みに失敗しました。もう一度お試しください。",
+    "workspaceCreateFailed": "ワークスペースを作成できませんでした。",
+    "inviteFailed": "招待を保存できませんでした。",
+    "roleUpdateFailed": "メンバーの役割を更新できませんでした。",
+    "removeMemberFailed": "メンバーを削除できませんでした。",
+    "retryFailed": "投稿の再試行に失敗しました。"
+  },
+  "setup": {
+    "welcomeTitle": "Tagvへようこそ！",
+    "welcomeSubtitle": "最初のワークスペースを作成して、コンテンツのスケジュールを始めましょう。",
+    "workspaceNameLabel": "ワークスペース名",
+    "workspaceNamePlaceholder": "例: My Company",
+    "timezoneLabel": "デフォルトのタイムゾーン",
+    "creating": "ワークスペースを作成しています...",
+    "getStarted": "はじめる"
+  },
+  "quickActions": {
+    "contentStudio": "コンテンツスタジオ",
+    "createPost": "投稿を作成",
+    "mediaLibrary": "メディアライブラリ",
+    "uploadFile": "ファイルをアップロード",
+    "socialAccounts": "ソーシャルアカウント",
+    "connectChannel": "チャンネルを接続",
+    "publishingCalendar": "投稿カレンダー",
+    "openCalendar": "カレンダーを開く"
+  },
+  "checklist": {
+    "heading": "スタートアップチェックリスト",
+    "hide": "チェックリストを隠す",
+    "show": "チェックリストを表示",
+    "done": "完了",
+    "pending": "未完了",
+    "start": "開始",
+    "steps": {
+      "createWorkspace": "ワークスペースを作成",
+      "connectProfile": "プロフィールを接続",
+      "uploadMedia": "メディアをアップロード",
+      "draftVariant": "バリアントを下書き",
+      "schedulePost": "投稿をスケジュール"
+    }
+  },
+  "failures": {
+    "heading": "アクティブな投稿エラー ({count})",
+    "failedAt": "失敗した日時",
+    "retrying": "再試行しています...",
+    "queueDetails": "キューの詳細"
+  },
+  "queue": {
+    "heading": "今後のキュー",
+    "empty": "予約された投稿はありません。",
+    "scheduleVariant": "バリアントをスケジュール",
+    "colSchedule": "スケジュール",
+    "colTitle": "タイトル",
+    "colPlatform": "プラットフォーム",
+    "colStatus": "ステータス"
+  },
+  "media": {
+    "heading": "最近のアップロード",
+    "manage": "メディアを管理",
+    "empty": "まだメディアがアップロードされていません。",
+    "upload": "メディアをアップロード",
+    "video": "動画"
+  },
+  "profiles": {
+    "heading": "接続済みプロフィール",
+    "manage": "管理",
+    "empty": "接続されたソーシャルアカウントはありません。",
+    "connect": "プロフィールを接続"
+  },
+  "team": {
+    "heading": "チーム設定",
+    "noMembers": "メンバーが読み込まれていません。",
+    "you": "（あなた）",
+    "remove": "削除",
+    "inviteMember": "メンバーを招待",
+    "emailPlaceholder": "email@example.com",
+    "inviteRole": "招待する役割",
+    "savedMessage": "招待を保存しました！ このリンクをユーザーと共有して参加してもらいましょう:",
+    "copyLink": "リンクをコピー",
+    "inviting": "招待しています...",
+    "sendInvitation": "招待を送信"
+  },
+  "workspaces": {
+    "heading": "ワークスペース ({count})",
+    "newNameLabel": "新しいワークスペース名",
+    "newNamePlaceholder": "例: My Next Workspace",
+    "timezoneLabel": "タイムゾーン",
+    "creating": "作成しています...",
+    "create": "ワークスペースを作成"
+  },
+  "roles": {
+    "owner": "オーナー",
+    "admin": "管理者",
+    "editor": "編集者",
+    "viewer": "閲覧者"
+  }
+}

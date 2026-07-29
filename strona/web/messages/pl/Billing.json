@@ -1,0 +1,12 @@
+{
+  "atLimit": "Osiągnięto limit planu: {label} ({used}/{limit}).",
+  "nearLimit": "Zbliżasz się do limitu planu: {label} ({used}/{limit}).",
+  "managePlan": "Zarządzaj planem",
+  "usage": {
+    "members": "członków zespołu",
+    "socialAccounts": "kont społecznościowych",
+    "storageMb": "przestrzeni dyskowej",
+    "aiGenerations": "generacji AI",
+    "scheduledPosts": "zaplanowanych publikacji"
+  }
+}
