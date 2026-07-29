@@ -1,0 +1,189 @@
+{
+  "nav": {
+    "features": "Özellikler",
+    "platforms": "Platformlar",
+    "howItWorks": "Nasıl çalışır",
+    "pricing": "Fiyatlandırma",
+    "login": "Giriş yap",
+    "tryFree": "Ücretsiz dene",
+    "menu": "Menü"
+  },
+  "cta": {
+    "startFree": "Ücretsiz başla",
+    "seeHow": "Nasıl çalıştığını gör",
+    "bookDemo": "Demo ayarla",
+    "contactUs": "Bize ulaşın"
+  },
+  "hero": {
+    "badge": "Yayınlama · zamanlama · yorumlar · büyüme",
+    "titleLine1": "Tek bir içerik.",
+    "titleLine2": "Her kanal.",
+    "titleLine3": "Tam kontrol.",
+    "subtitle": "İçeriğinizi bir kez hazırlayın, her platforma uyarlayın ve Facebook, Instagram, TikTok ve YouTube'da yayınlayın — hepsi tek bir panelden. Takvimde planlayın, yorumları yapay zekayla yanıtlayın ve nişinizde en hızlı büyüyenin kim olduğunu görün.",
+    "socialProof": "120 binden fazla takipçiyi yöneten haber odaları ve içerik üreticileri tarafından güveniliyor"
+  },
+  "visual": {
+    "baseMaterial": "temel içerik",
+    "cardTitle": "Brüksel'de yeni trafik kısıtlamaları",
+    "cardMeta": "reels_bxl.mp4 · 9:16",
+    "statusPublished": "▲ yayınlandı",
+    "statusReels": "▲ Reels",
+    "statusQueued": "▲ sırada",
+    "statusShort": "▲ Short"
+  },
+  "logoStrip": {
+    "publishOn": "Şuralara yayınla:"
+  },
+  "features": {
+    "eyebrow": "Özellikler",
+    "title": "İhtiyacınız olan her şey, tek bir panelde",
+    "subtitle": "Uygulamalar arasında geçiş yok. Fikirden yayınlamaya, sonuçlarınızı analiz etmeye kadar.",
+    "multiPlatform": {
+      "title": "Çok platformlu yayınlama",
+      "desc": "İçeriğinizi bir kez ekleyin ve açıklamayı, hashtag'leri ve küçük resmi her kanal için ayrı ayrı uyarlayın.",
+      "tag": "çapraz paylaşım"
+    },
+    "calendar": {
+      "title": "Takvim ve sıra",
+      "desc": "Gönderilerinizi ay ve hafta görünümlerinde planlayın. Sıra, hiçbir şeyin planlamadan çıkmamasını sağlar.",
+      "tag": "zamanlayıcı"
+    },
+    "evergreen": {
+      "title": "Evergreen otomatik yeniden paylaşım",
+      "desc": "En iyi içerikleriniz kurallara göre otomatik olarak geri döner — spam koruması yerleşik.",
+      "tag": "otomasyon"
+    },
+    "inbox": {
+      "title": "Ortak yorum gelen kutusu",
+      "desc": "Tüm kanallarınızdan gelen yorumlar tek bir yerde. Kaos olmadan yanıtlayın, etiketleyin ve denetleyin.",
+      "tag": "etkileşim"
+    },
+    "ai": {
+      "title": "Açıklamalar ve yanıtlar için yapay zeka",
+      "desc": "Açıklamalar, hashtag'ler ve yorum yanıtları için doğal öneriler — onayı siz verirsiniz.",
+      "tag": "yapay zeka asistanı"
+    },
+    "competitors": {
+      "title": "Rakip analizi",
+      "desc": "Rakiplerinizin profillerini ekleyin, büyüme oranlarını karşılaştırın ve nişinizde en hızlı büyüyenin kim olduğunu görün.",
+      "tag": "istihbarat"
+    }
+  },
+  "howItWorks": {
+    "eyebrow": "Nasıl çalışır",
+    "title": "Dosyadan yayına üç adımda",
+    "step1": {
+      "title": "İçeriğinizi ekleyin",
+      "desc": "Bir video veya grafik yükleyin ya da bir projeyi doğrudan Canva'dan içe aktarın. Tek dosya, tek temel açıklama."
+    },
+    "step2": {
+      "title": "Her platforma uyarlayın",
+      "desc": "Kanallarınızı seçin ve içeriği her biri için uyarlayın. Yapay zeka, her format için açıklamalar ve hashtag'ler önerir."
+    },
+    "step3": {
+      "title": "Zamanlayın ve yayınlayın",
+      "desc": "Takvimde bir saat belirleyin veya hemen yayınlayın. Durumu ve varsa hataları gerçek zamanlı olarak görürsünüz."
+    }
+  },
+  "analytics": {
+    "eyebrow": "Büyüme ve rekabet",
+    "title": "Diğerlerinden daha hızlı büyüyüp büyümediğinizi görün",
+    "subtitle": "Takipçi ve abonelerin günlük anlık görüntüleri, rakiplerinizle karşılaştırmalar ve birisi hızlandığında veya kanalınız yavaşladığında uyarılar.",
+    "feature1": "Takipçileri ve aboneleri gün gün takip edin",
+    "feature2": "Nişinizdeki profillerin büyüme oranına göre sıralaması",
+    "feature3": "Ani büyümeler, düşüşler ve anormallikler için uyarılar",
+    "feature4": "Verileri CSV'ye aktarın, üst planlarda PDF raporlarıyla",
+    "demoTitle": "Belçika'daki Polonya medyası · Instagram",
+    "demoRange": "30 gün",
+    "you": "Siz",
+    "demoFootnote": "Hızınız: +39 takipçi/gün — gruptaki en yüksek"
+  },
+  "pricing": {
+    "eyebrow": "Fiyatlandırma",
+    "title": "Her aşama için basit bir plan",
+    "subtitle": "Ücretsiz başlayın. Yalnızca daha fazla kanala ve otomasyona ihtiyacınız olduğunda ödeyin.",
+    "perMonth": "zł / ay",
+    "popular": "En popüler",
+    "starter": {
+      "name": "Starter",
+      "desc": "İlk adımlarını atan tek bir içerik üreticisi için.",
+      "f1": "2 bağlı kanal",
+      "f2": "Takvim ve zamanlama",
+      "f3": "Yorum gelen kutusu",
+      "f4": "Temel analizler"
+    },
+    "pro": {
+      "name": "Pro",
+      "desc": "Aktif içerik üreticileri ve küçük haber odaları için.",
+      "cta": "Pro'yu seç",
+      "f1": "4 platformun tümü",
+      "f2": "Evergreen otomatik yeniden paylaşım",
+      "f3": "Yapay zeka: açıklamalar, hashtag'ler, yanıtlar",
+      "f4": "Rakip analizi + uyarılar",
+      "f5": "Canva entegrasyonu"
+    },
+    "agency": {
+      "name": "Agency",
+      "desc": "Birden fazla markayı yöneten ekipler için.",
+      "f1": "Birden fazla çalışma alanı",
+      "f2": "Roller ve müşteri onayı",
+      "f3": "PDF raporları ve dışa aktarmalar",
+      "f4": "Etkinlik geçmişi ve denetim",
+      "f5": "Öncelikli destek"
+    }
+  },
+  "finalCta": {
+    "title": "Bir kez hazırlayın. Her yerde yayınlayın.",
+    "subtitle": "Dakikalar içinde bir hesap oluşturun ve kanallarınızın tek bir yerden büyümesini izleyin."
+  },
+  "footer": {
+    "tagline": "Sosyal medya için web operasyon merkezi. Yayınlama, zamanlama, yorumlar, yapay zeka ve rakip analizi tek bir panelde.",
+    "productHeading": "Ürün",
+    "roadmap": "Yol haritası",
+    "companyHeading": "Şirket",
+    "about": "Hakkımızda",
+    "contact": "İletişim",
+    "blog": "Blog",
+    "careers": "Kariyer",
+    "supportHeading": "Destek",
+    "help": "Yardım",
+    "status": "Durum",
+    "privacy": "Gizlilik politikası",
+    "terms": "Hizmet şartları",
+    "copyright": "© 2026 tagv.io. Tüm hakları saklıdır.",
+    "madeIn": "İçerik üreticileri ve haber odaları için Belçika'da 🇧🇪 üretildi"
+  },
+  "offline": {
+    "title": "İnternet bağlantısı yok",
+    "message": "Bu sayfayı yükleyemedik. Bağlantınızı kontrol edip tekrar deneyin.",
+    "retry": "Tekrar dene"
+  },
+  "calendar": {
+    "missingToken": "Paylaşılan takvim belirteci eksik.",
+    "loadError": "Paylaşılan takvim yüklenemedi.",
+    "loading": "Paylaşılan takvim yükleniyor...",
+    "defaultWorkspace": "Paylaşılan takvim",
+    "defaultShareName": "Müşteri incelemesi",
+    "intro": "Zamanlanmış gönderileri inceleyin ve bekleyen içeriği onaylayın.",
+    "passwordPlaceholder": "Gerekirse parola",
+    "postApproved": "Gönderi onaylandı.",
+    "postRejected": "Gönderi reddedildi.",
+    "decisionFailed": "Karar başarısız oldu.",
+    "nameAndCommentRequired": "Göndermeden önce lütfen adınızı ve bir yorum girin.",
+    "commentSubmitted": "Yorum gönderildi.",
+    "commentFailed": "Yorum gönderilemedi.",
+    "scheduledPosts": "Zamanlanmış gönderiler",
+    "noScheduledPosts": "Bu paylaşılan görünümde zamanlanmış gönderi yok.",
+    "waitingApproval": "Onay bekliyor",
+    "noPendingApprovals": "Onay bekleyen gönderi yok.",
+    "commentPlaceholder": "Onay/ret için isteğe bağlı yorum",
+    "approve": "Onayla",
+    "reject": "Reddet",
+    "leaveCommentTitle": "Bir yorum bırakın (onaylamadan veya reddetmeden)",
+    "yourNamePlaceholder": "Adınız",
+    "yourCommentPlaceholder": "Yorumunuz",
+    "send": "Gönder",
+    "noPreviewText": "Önizleme metni yok",
+    "untitledPost": "Başlıksız gönderi"
+  }
+}

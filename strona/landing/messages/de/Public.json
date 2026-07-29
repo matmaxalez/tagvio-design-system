@@ -1,0 +1,189 @@
+{
+  "nav": {
+    "features": "Funktionen",
+    "platforms": "Plattformen",
+    "howItWorks": "So funktioniert's",
+    "pricing": "Preise",
+    "login": "Anmelden",
+    "tryFree": "Kostenlos testen",
+    "menu": "Menü"
+  },
+  "cta": {
+    "startFree": "Kostenlos starten",
+    "seeHow": "So funktioniert's ansehen",
+    "bookDemo": "Demo buchen",
+    "contactUs": "Kontakt aufnehmen"
+  },
+  "hero": {
+    "badge": "Veröffentlichen · Planen · Kommentare · Wachstum",
+    "titleLine1": "Ein Inhalt.",
+    "titleLine2": "Alle Kanäle.",
+    "titleLine3": "Volle Kontrolle.",
+    "subtitle": "Erstelle deinen Inhalt einmal, passe ihn an jede Plattform an und veröffentliche ihn auf Facebook, Instagram, TikTok und YouTube — alles über ein einziges Dashboard. Plane im Kalender, beantworte Kommentare mit KI und sieh, wer in deiner Nische am schnellsten wächst.",
+    "socialProof": "Vertraut von Redaktionen und Creatorn mit über 120.000 Followern"
+  },
+  "visual": {
+    "baseMaterial": "Basis-Inhalt",
+    "cardTitle": "Neue Verkehrsbeschränkungen in Brüssel",
+    "cardMeta": "reels_bxl.mp4 · 9:16",
+    "statusPublished": "▲ veröffentlicht",
+    "statusReels": "▲ Reels",
+    "statusQueued": "▲ in Warteschlange",
+    "statusShort": "▲ Short"
+  },
+  "logoStrip": {
+    "publishOn": "Veröffentlichen auf:"
+  },
+  "features": {
+    "eyebrow": "Funktionen",
+    "title": "Alles, was du brauchst, in einem Dashboard",
+    "subtitle": "Kein Springen zwischen Apps. Von der Idee über die Veröffentlichung bis zur Auswertung deiner Ergebnisse.",
+    "multiPlatform": {
+      "title": "Veröffentlichung auf mehreren Plattformen",
+      "desc": "Füge deinen Inhalt einmal hinzu und passe Beschreibung, Hashtags und Thumbnail separat für jeden Kanal an.",
+      "tag": "cross-posting"
+    },
+    "calendar": {
+      "title": "Kalender und Warteschlange",
+      "desc": "Plane deine Beiträge in der Monats- und Wochenansicht. Die Warteschlange sorgt dafür, dass nichts aus dem Zeitplan fällt.",
+      "tag": "scheduler"
+    },
+    "evergreen": {
+      "title": "Evergreen-Auto-Reposting",
+      "desc": "Deine besten Inhalte kommen regelbasiert automatisch zurück — mit integriertem Spamschutz.",
+      "tag": "Automatisierung"
+    },
+    "inbox": {
+      "title": "Gemeinsamer Kommentar-Posteingang",
+      "desc": "Alle Kommentare deiner Kanäle an einem Ort. Antworte, markiere und moderiere ohne Chaos.",
+      "tag": "engagement"
+    },
+    "ai": {
+      "title": "KI für Beschreibungen und Antworten",
+      "desc": "Natürliche Vorschläge für Captions, Hashtags und Kommentarantworten — du bestätigst sie.",
+      "tag": "AI assistant"
+    },
+    "competitors": {
+      "title": "Wettbewerbsanalyse",
+      "desc": "Füge die Profile deiner Konkurrenten hinzu, vergleiche Wachstumsraten und sieh, wer in deiner Nische am schnellsten wächst.",
+      "tag": "intelligence"
+    }
+  },
+  "howItWorks": {
+    "eyebrow": "So funktioniert's",
+    "title": "Von der Datei zur Veröffentlichung in drei Schritten",
+    "step1": {
+      "title": "Inhalt hinzufügen",
+      "desc": "Lade ein Video oder eine Grafik hoch oder importiere ein Projekt direkt aus Canva. Eine Datei, eine Basis-Beschreibung."
+    },
+    "step2": {
+      "title": "An die Plattformen anpassen",
+      "desc": "Wähle deine Kanäle und passe den Inhalt an jeden einzelnen an. Die KI schlägt Beschreibungen und Hashtags für jedes Format vor."
+    },
+    "step3": {
+      "title": "Planen und veröffentlichen",
+      "desc": "Lege eine Uhrzeit im Kalender fest oder veröffentliche sofort. Status und mögliche Fehler siehst du in Echtzeit."
+    }
+  },
+  "analytics": {
+    "eyebrow": "Wachstum und Wettbewerb",
+    "title": "Sieh, ob du schneller wächst als andere",
+    "subtitle": "Tägliche Snapshots von Followern und Abonnenten, Vergleiche mit deiner Konkurrenz sowie Warnungen, wenn jemand beschleunigt oder wenn dein Kanal langsamer wird.",
+    "feature1": "Verfolge Follower und Abonnenten Tag für Tag",
+    "feature2": "Ein Ranking der Profile in deiner Nische nach Wachstumsrate",
+    "feature3": "Warnungen bei plötzlichem Wachstum, Rückgängen und Anomalien",
+    "feature4": "Datenexport als CSV, in höheren Tarifen mit PDF-Berichten",
+    "demoTitle": "Polnische Medien in Belgien · Instagram",
+    "demoRange": "30 Tage",
+    "you": "Du",
+    "demoFootnote": "Dein Tempo: +39 Follower/Tag — das höchste in der Gruppe"
+  },
+  "pricing": {
+    "eyebrow": "Preise",
+    "title": "Ein einfacher Tarif für jede Phase",
+    "subtitle": "Starte kostenlos. Zahle erst, wenn du mehr Kanäle und Automatisierung brauchst.",
+    "perMonth": "zł / Mon.",
+    "popular": "Am beliebtesten",
+    "starter": {
+      "name": "Starter",
+      "desc": "Für einen einzelnen Creator, der seine ersten Schritte macht.",
+      "f1": "2 verbundene Kanäle",
+      "f2": "Kalender und Planung",
+      "f3": "Kommentar-Posteingang",
+      "f4": "Basis-Analysen"
+    },
+    "pro": {
+      "name": "Pro",
+      "desc": "Für aktive Creator und kleine Redaktionen.",
+      "cta": "Pro wählen",
+      "f1": "Alle 4 Plattformen",
+      "f2": "Evergreen-Auto-Reposting",
+      "f3": "KI: Beschreibungen, Hashtags, Antworten",
+      "f4": "Wettbewerbsanalyse + Warnungen",
+      "f5": "Canva-Integration"
+    },
+    "agency": {
+      "name": "Agentur",
+      "desc": "Für Teams, die mehrere Marken betreuen.",
+      "f1": "Mehrere Workspaces",
+      "f2": "Rollen und Kundenfreigabe",
+      "f3": "PDF-Berichte und Exporte",
+      "f4": "Aktivitätsverlauf und Audit",
+      "f5": "Prioritäts-Support"
+    }
+  },
+  "finalCta": {
+    "title": "Einmal erstellen. Überall veröffentlichen.",
+    "subtitle": "Erstelle in wenigen Minuten ein Konto und sieh, wie deine Kanäle von einem Ort aus wachsen."
+  },
+  "footer": {
+    "tagline": "Das Web-Operations-Hub für Social Media. Veröffentlichung, Planung, Kommentare, KI und Wettbewerbsanalyse in einem Dashboard.",
+    "productHeading": "Produkt",
+    "roadmap": "Roadmap",
+    "companyHeading": "Unternehmen",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "blog": "Blog",
+    "careers": "Karriere",
+    "supportHeading": "Support",
+    "help": "Hilfe",
+    "status": "Status",
+    "privacy": "Datenschutzerklärung",
+    "terms": "Nutzungsbedingungen",
+    "copyright": "© 2026 tagv.io. Alle Rechte vorbehalten.",
+    "madeIn": "Gemacht in Belgien 🇧🇪 für Creator und Redaktionen"
+  },
+  "offline": {
+    "title": "Keine Internetverbindung",
+    "message": "Diese Seite konnte nicht geladen werden. Überprüfe deine Verbindung und versuche es erneut.",
+    "retry": "Erneut versuchen"
+  },
+  "calendar": {
+    "missingToken": "Token für den geteilten Kalender fehlt.",
+    "loadError": "Der geteilte Kalender konnte nicht geladen werden.",
+    "loading": "Geteilter Kalender wird geladen...",
+    "defaultWorkspace": "Geteilter Kalender",
+    "defaultShareName": "Kundenfreigabe",
+    "intro": "Überprüfe geplante Beiträge und gib ausstehende Inhalte frei.",
+    "passwordPlaceholder": "Passwort, falls erforderlich",
+    "postApproved": "Beitrag freigegeben.",
+    "postRejected": "Beitrag abgelehnt.",
+    "decisionFailed": "Entscheidung fehlgeschlagen.",
+    "nameAndCommentRequired": "Bitte gib deinen Namen und einen Kommentar ein, bevor du absendest.",
+    "commentSubmitted": "Kommentar abgesendet.",
+    "commentFailed": "Kommentar fehlgeschlagen.",
+    "scheduledPosts": "Geplante Beiträge",
+    "noScheduledPosts": "In dieser geteilten Ansicht sind keine geplanten Beiträge verfügbar.",
+    "waitingApproval": "Warten auf Freigabe",
+    "noPendingApprovals": "Kein Beitrag wartet auf Freigabe.",
+    "commentPlaceholder": "Optionaler Kommentar zum Freigeben/Ablehnen",
+    "approve": "Freigeben",
+    "reject": "Ablehnen",
+    "leaveCommentTitle": "Hinterlasse einen Kommentar (ohne Freigabe oder Ablehnung)",
+    "yourNamePlaceholder": "Dein Name",
+    "yourCommentPlaceholder": "Dein Kommentar",
+    "send": "Senden",
+    "noPreviewText": "Kein Vorschautext",
+    "untitledPost": "Beitrag ohne Titel"
+  }
+}

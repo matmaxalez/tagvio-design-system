@@ -1,0 +1,189 @@
+{
+  "nav": {
+    "features": "Funcionalidades",
+    "platforms": "Plataformas",
+    "howItWorks": "Como funciona",
+    "pricing": "Preços",
+    "login": "Iniciar sessão",
+    "tryFree": "Experimentar grátis",
+    "menu": "Menu"
+  },
+  "cta": {
+    "startFree": "Comece gratuitamente",
+    "seeHow": "Veja como funciona",
+    "bookDemo": "Marcar uma demonstração",
+    "contactUs": "Contacte-nos"
+  },
+  "hero": {
+    "badge": "Publicação · agendamento · comentários · crescimento",
+    "titleLine1": "Um só conteúdo.",
+    "titleLine2": "Todos os canais.",
+    "titleLine3": "Controlo total.",
+    "subtitle": "Prepare o seu conteúdo uma vez, adapte-o a cada plataforma e publique no Facebook, Instagram, TikTok e YouTube — tudo a partir de um único painel. Planeie no calendário, responda a comentários com IA e veja quem no seu nicho está a crescer mais depressa.",
+    "socialProof": "A confiança de redações e criadores que gerem mais de 120 mil seguidores"
+  },
+  "visual": {
+    "baseMaterial": "conteúdo base",
+    "cardTitle": "Novas restrições de trânsito em Bruxelas",
+    "cardMeta": "reels_bxl.mp4 · 9:16",
+    "statusPublished": "▲ publicado",
+    "statusReels": "▲ Reels",
+    "statusQueued": "▲ na fila",
+    "statusShort": "▲ Short"
+  },
+  "logoStrip": {
+    "publishOn": "Publicar em:"
+  },
+  "features": {
+    "eyebrow": "Funcionalidades",
+    "title": "Tudo o que precisa, num único painel",
+    "subtitle": "Sem saltar entre aplicações. Da ideia, passando pela publicação, até à análise dos seus resultados.",
+    "multiPlatform": {
+      "title": "Publicação multiplataforma",
+      "desc": "Adicione o seu conteúdo uma vez e adapte a legenda, as hashtags e a miniatura separadamente para cada canal.",
+      "tag": "cross-posting"
+    },
+    "calendar": {
+      "title": "Calendário e fila",
+      "desc": "Planeie as suas publicações nas vistas de mês e semana. A fila garante que nada sai do agendamento.",
+      "tag": "agendador"
+    },
+    "evergreen": {
+      "title": "Republicação automática evergreen",
+      "desc": "O seu melhor conteúdo regressa automaticamente com base em regras — com proteção contra spam integrada.",
+      "tag": "automação"
+    },
+    "inbox": {
+      "title": "Caixa de comentários partilhada",
+      "desc": "Todos os comentários dos seus canais num só lugar. Responda, etiquete e modere sem o caos.",
+      "tag": "interação"
+    },
+    "ai": {
+      "title": "IA para legendas e respostas",
+      "desc": "Sugestões naturais para legendas, hashtags e respostas a comentários — você é que aprova.",
+      "tag": "assistente de IA"
+    },
+    "competitors": {
+      "title": "Análise da concorrência",
+      "desc": "Adicione os perfis dos seus rivais, compare os ritmos de crescimento e veja quem no seu nicho está a crescer mais depressa.",
+      "tag": "inteligência"
+    }
+  },
+  "howItWorks": {
+    "eyebrow": "Como funciona",
+    "title": "Do ficheiro à publicação em três passos",
+    "step1": {
+      "title": "Adicione o seu conteúdo",
+      "desc": "Carregue um vídeo ou gráfico, ou importe um projeto diretamente do Canva. Um ficheiro, uma legenda base."
+    },
+    "step2": {
+      "title": "Adapte-o a cada plataforma",
+      "desc": "Escolha os seus canais e adapte o conteúdo a cada um. A IA sugere legendas e hashtags para cada formato."
+    },
+    "step3": {
+      "title": "Agende e publique",
+      "desc": "Defina uma hora no calendário ou publique de imediato. Vê o estado e quaisquer erros em tempo real."
+    }
+  },
+  "analytics": {
+    "eyebrow": "Crescimento e concorrência",
+    "title": "Veja se está a crescer mais depressa do que os restantes",
+    "subtitle": "Instantâneos diários de seguidores e subscritores, comparações com os seus concorrentes e alertas quando alguém acelera ou quando o seu canal abranda.",
+    "feature1": "Acompanhe seguidores e subscritores dia após dia",
+    "feature2": "Uma classificação de perfis no seu nicho por ritmo de crescimento",
+    "feature3": "Alertas de crescimento súbito, quedas e anomalias",
+    "feature4": "Exporte dados para CSV, com relatórios em PDF nos planos superiores",
+    "demoTitle": "Meios de comunicação polacos na Bélgica · Instagram",
+    "demoRange": "30 dias",
+    "you": "Você",
+    "demoFootnote": "O seu ritmo: +39 seguidores/dia — o mais elevado do grupo"
+  },
+  "pricing": {
+    "eyebrow": "Preços",
+    "title": "Um plano simples para cada fase",
+    "subtitle": "Comece gratuitamente. Pague apenas quando precisar de mais canais e automação.",
+    "perMonth": "zł / mês",
+    "popular": "Mais popular",
+    "starter": {
+      "name": "Starter",
+      "desc": "Para um criador individual a dar os primeiros passos.",
+      "f1": "2 canais ligados",
+      "f2": "Calendário e agendamento",
+      "f3": "Caixa de comentários",
+      "f4": "Análises básicas"
+    },
+    "pro": {
+      "name": "Pro",
+      "desc": "Para criadores ativos e pequenas redações.",
+      "cta": "Escolher Pro",
+      "f1": "As 4 plataformas",
+      "f2": "Republicação automática evergreen",
+      "f3": "IA: legendas, hashtags, respostas",
+      "f4": "Análise da concorrência + alertas",
+      "f5": "Integração com o Canva"
+    },
+    "agency": {
+      "name": "Agency",
+      "desc": "Para equipas que gerem várias marcas.",
+      "f1": "Vários espaços de trabalho",
+      "f2": "Funções e aprovação do cliente",
+      "f3": "Relatórios em PDF e exportações",
+      "f4": "Histórico de atividade e auditoria",
+      "f5": "Suporte prioritário"
+    }
+  },
+  "finalCta": {
+    "title": "Prepare uma vez. Publique em todo o lado.",
+    "subtitle": "Crie uma conta em minutos e veja os seus canais crescer a partir de um só lugar."
+  },
+  "footer": {
+    "tagline": "O centro de operações web para redes sociais. Publicação, agendamento, comentários, IA e análise da concorrência num único painel.",
+    "productHeading": "Produto",
+    "roadmap": "Roteiro",
+    "companyHeading": "Empresa",
+    "about": "Sobre nós",
+    "contact": "Contacto",
+    "blog": "Blogue",
+    "careers": "Carreiras",
+    "supportHeading": "Suporte",
+    "help": "Ajuda",
+    "status": "Estado",
+    "privacy": "Política de privacidade",
+    "terms": "Termos de serviço",
+    "copyright": "© 2026 tagv.io. Todos os direitos reservados.",
+    "madeIn": "Feito na Bélgica 🇧🇪 para criadores e redações"
+  },
+  "offline": {
+    "title": "Sem ligação à Internet",
+    "message": "Não foi possível carregar esta página. Verifique a sua ligação e tente novamente.",
+    "retry": "Tentar novamente"
+  },
+  "calendar": {
+    "missingToken": "Token do calendário partilhado em falta.",
+    "loadError": "Não foi possível carregar o calendário partilhado.",
+    "loading": "A carregar o calendário partilhado...",
+    "defaultWorkspace": "Calendário partilhado",
+    "defaultShareName": "Revisão do cliente",
+    "intro": "Reveja as publicações agendadas e aprove o conteúdo pendente.",
+    "passwordPlaceholder": "Palavra-passe, se necessária",
+    "postApproved": "Publicação aprovada.",
+    "postRejected": "Publicação rejeitada.",
+    "decisionFailed": "A decisão falhou.",
+    "nameAndCommentRequired": "Introduza o seu nome e um comentário antes de submeter.",
+    "commentSubmitted": "Comentário submetido.",
+    "commentFailed": "O comentário falhou.",
+    "scheduledPosts": "Publicações agendadas",
+    "noScheduledPosts": "Não há publicações agendadas disponíveis nesta vista partilhada.",
+    "waitingApproval": "A aguardar aprovação",
+    "noPendingApprovals": "Não há publicações a aguardar aprovação.",
+    "commentPlaceholder": "Comentário opcional para aprovar/rejeitar",
+    "approve": "Aprovar",
+    "reject": "Rejeitar",
+    "leaveCommentTitle": "Deixar um comentário (sem aprovar ou rejeitar)",
+    "yourNamePlaceholder": "O seu nome",
+    "yourCommentPlaceholder": "O seu comentário",
+    "send": "Enviar",
+    "noPreviewText": "Sem texto de pré-visualização",
+    "untitledPost": "Publicação sem título"
+  }
+}

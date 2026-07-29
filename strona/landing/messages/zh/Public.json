@@ -1,0 +1,189 @@
+{
+  "nav": {
+    "features": "功能",
+    "platforms": "平台",
+    "howItWorks": "工作原理",
+    "pricing": "定价",
+    "login": "登录",
+    "tryFree": "免费试用",
+    "menu": "菜单"
+  },
+  "cta": {
+    "startFree": "免费开始",
+    "seeHow": "了解工作原理",
+    "bookDemo": "预约演示",
+    "contactUs": "联系我们"
+  },
+  "hero": {
+    "badge": "发布 · 排期 · 评论 · 增长",
+    "titleLine1": "一份内容。",
+    "titleLine2": "每个渠道。",
+    "titleLine3": "全面掌控。",
+    "subtitle": "一次准备好您的内容，为每个平台量身定制，并发布到 Facebook、Instagram、TikTok 和 YouTube——全部通过一个仪表板完成。在日历中规划，用 AI 回复评论，看看您所在领域中谁增长得最快。",
+    "socialProof": "受到管理超过 12 万粉丝的新闻编辑室和创作者的信赖"
+  },
+  "visual": {
+    "baseMaterial": "基础内容",
+    "cardTitle": "布鲁塞尔新的交通限制",
+    "cardMeta": "reels_bxl.mp4 · 9:16",
+    "statusPublished": "▲ 已发布",
+    "statusReels": "▲ Reels",
+    "statusQueued": "▲ 队列中",
+    "statusShort": "▲ Short"
+  },
+  "logoStrip": {
+    "publishOn": "发布到："
+  },
+  "features": {
+    "eyebrow": "功能",
+    "title": "您所需的一切，尽在一个仪表板",
+    "subtitle": "无需在应用之间切换。从创意、发布到分析结果，一站式完成。",
+    "multiPlatform": {
+      "title": "多平台发布",
+      "desc": "只需添加一次内容，即可为每个渠道单独定制说明文字、话题标签和缩略图。",
+      "tag": "跨平台发布"
+    },
+    "calendar": {
+      "title": "日历与队列",
+      "desc": "在月视图和周视图中规划您的帖子。队列确保没有任何内容会从排期中遗漏。",
+      "tag": "排期器"
+    },
+    "evergreen": {
+      "title": "常青自动转发",
+      "desc": "您最优质的内容会根据规则自动重新发布——并内置防垃圾保护。",
+      "tag": "自动化"
+    },
+    "inbox": {
+      "title": "共享评论收件箱",
+      "desc": "来自各渠道的所有评论集中在一处。回复、标记和审核，井然有序。",
+      "tag": "互动"
+    },
+    "ai": {
+      "title": "AI 生成说明文字和回复",
+      "desc": "为说明文字、话题标签和评论回复提供自然的建议——由您来批准。",
+      "tag": "AI 助手"
+    },
+    "competitors": {
+      "title": "竞争对手分析",
+      "desc": "添加对手的资料，比较增长速度，看看您所在领域中谁增长得最快。",
+      "tag": "情报"
+    }
+  },
+  "howItWorks": {
+    "eyebrow": "工作原理",
+    "title": "从文件到发布，只需三步",
+    "step1": {
+      "title": "添加您的内容",
+      "desc": "上传视频或图形，或直接从 Canva 导入项目。一个文件，一段基础说明文字。"
+    },
+    "step2": {
+      "title": "为每个平台定制",
+      "desc": "选择您的渠道，并为每个渠道调整内容。AI 会为每种格式建议说明文字和话题标签。"
+    },
+    "step3": {
+      "title": "排期并发布",
+      "desc": "在日历中设定时间或立即发布。您可以实时查看状态和任何错误。"
+    }
+  },
+  "analytics": {
+    "eyebrow": "增长与竞争",
+    "title": "看看您是否比其他人增长得更快",
+    "subtitle": "每日粉丝和订阅者快照、与竞争对手的对比，以及当有人加速或您的渠道放缓时的提醒。",
+    "feature1": "逐日跟踪粉丝和订阅者",
+    "feature2": "按增长速度对您所在领域的资料进行排名",
+    "feature3": "针对突然增长、下降和异常的提醒",
+    "feature4": "将数据导出为 CSV，更高级套餐还提供 PDF 报告",
+    "demoTitle": "比利时的波兰媒体 · Instagram",
+    "demoRange": "30 天",
+    "you": "您",
+    "demoFootnote": "您的增速：+39 粉丝/天——本组中最高"
+  },
+  "pricing": {
+    "eyebrow": "定价",
+    "title": "适合每个阶段的简单套餐",
+    "subtitle": "免费开始。仅在需要更多渠道和自动化时付费。",
+    "perMonth": "zł / 月",
+    "popular": "最受欢迎",
+    "starter": {
+      "name": "入门版",
+      "desc": "适合迈出第一步的单个创作者。",
+      "f1": "2 个已连接渠道",
+      "f2": "日历与排期",
+      "f3": "评论收件箱",
+      "f4": "基础分析"
+    },
+    "pro": {
+      "name": "专业版",
+      "desc": "适合活跃的创作者和小型新闻编辑室。",
+      "cta": "选择专业版",
+      "f1": "全部 4 个平台",
+      "f2": "常青自动转发",
+      "f3": "AI：说明文字、话题标签、回复",
+      "f4": "竞争对手分析 + 提醒",
+      "f5": "Canva 集成"
+    },
+    "agency": {
+      "name": "代理版",
+      "desc": "适合管理多个品牌的团队。",
+      "f1": "多个工作区",
+      "f2": "角色与客户审批",
+      "f3": "PDF 报告和导出",
+      "f4": "活动历史和审计",
+      "f5": "优先支持"
+    }
+  },
+  "finalCta": {
+    "title": "一次准备。到处发布。",
+    "subtitle": "几分钟内创建账号，在一个地方观看您的渠道成长。"
+  },
+  "footer": {
+    "tagline": "社交媒体的网络运营中心。发布、排期、评论、AI 和竞争对手分析尽在一个仪表板。",
+    "productHeading": "产品",
+    "roadmap": "路线图",
+    "companyHeading": "公司",
+    "about": "关于我们",
+    "contact": "联系方式",
+    "blog": "博客",
+    "careers": "招聘",
+    "supportHeading": "支持",
+    "help": "帮助",
+    "status": "系统状态",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "copyright": "© 2026 tagv.io。保留所有权利。",
+    "madeIn": "在比利时 🇧🇪 为创作者和新闻编辑室打造"
+  },
+  "offline": {
+    "title": "无网络连接",
+    "message": "我们无法加载此页面。请检查您的连接并重试。",
+    "retry": "重试"
+  },
+  "calendar": {
+    "missingToken": "缺少共享日历令牌。",
+    "loadError": "无法加载共享日历。",
+    "loading": "正在加载共享日历...",
+    "defaultWorkspace": "共享日历",
+    "defaultShareName": "客户审核",
+    "intro": "审核已排期的帖子并批准待处理的内容。",
+    "passwordPlaceholder": "密码（如需要）",
+    "postApproved": "帖子已批准。",
+    "postRejected": "帖子已拒绝。",
+    "decisionFailed": "决定失败。",
+    "nameAndCommentRequired": "请在提交前输入您的姓名和评论。",
+    "commentSubmitted": "评论已提交。",
+    "commentFailed": "评论失败。",
+    "scheduledPosts": "已排期帖子",
+    "noScheduledPosts": "此共享视图中没有可用的已排期帖子。",
+    "waitingApproval": "等待审批",
+    "noPendingApprovals": "没有帖子等待审批。",
+    "commentPlaceholder": "批准/拒绝的可选评论",
+    "approve": "批准",
+    "reject": "拒绝",
+    "leaveCommentTitle": "留下评论（不批准或拒绝）",
+    "yourNamePlaceholder": "您的姓名",
+    "yourCommentPlaceholder": "您的评论",
+    "send": "发送",
+    "noPreviewText": "没有预览文本",
+    "untitledPost": "未命名帖子"
+  }
+}

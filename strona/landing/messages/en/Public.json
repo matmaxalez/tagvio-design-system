@@ -1,0 +1,189 @@
+{
+  "nav": {
+    "features": "Features",
+    "platforms": "Platforms",
+    "howItWorks": "How it works",
+    "pricing": "Pricing",
+    "login": "Log in",
+    "tryFree": "Try it free",
+    "menu": "Menu"
+  },
+  "cta": {
+    "startFree": "Start for free",
+    "seeHow": "See how it works",
+    "bookDemo": "Book a demo",
+    "contactUs": "Contact us"
+  },
+  "hero": {
+    "badge": "Publishing · scheduling · comments · growth",
+    "titleLine1": "One piece of content.",
+    "titleLine2": "Every channel.",
+    "titleLine3": "Full control.",
+    "subtitle": "Prepare your content once, tailor it to every platform and publish to Facebook, Instagram, TikTok and YouTube — all from a single dashboard. Plan in the calendar, reply to comments with AI and see who in your niche is growing the fastest.",
+    "socialProof": "Trusted by newsrooms and creators managing over 120k followers"
+  },
+  "visual": {
+    "baseMaterial": "base content",
+    "cardTitle": "New traffic restrictions in Brussels",
+    "cardMeta": "reels_bxl.mp4 · 9:16",
+    "statusPublished": "▲ published",
+    "statusReels": "▲ Reels",
+    "statusQueued": "▲ in queue",
+    "statusShort": "▲ Short"
+  },
+  "logoStrip": {
+    "publishOn": "Publish to:"
+  },
+  "features": {
+    "eyebrow": "Features",
+    "title": "Everything you need, in one dashboard",
+    "subtitle": "No jumping between apps. From idea, through publishing, to analyzing your results.",
+    "multiPlatform": {
+      "title": "Multi-platform publishing",
+      "desc": "Add your content once and tailor the caption, hashtags and thumbnail separately for each channel.",
+      "tag": "cross-posting"
+    },
+    "calendar": {
+      "title": "Calendar and queue",
+      "desc": "Plan your posts in month and week views. The queue makes sure nothing falls off the schedule.",
+      "tag": "scheduler"
+    },
+    "evergreen": {
+      "title": "Evergreen auto-reposting",
+      "desc": "Your best content comes back automatically based on rules — with spam protection built in.",
+      "tag": "automation"
+    },
+    "inbox": {
+      "title": "Shared comment inbox",
+      "desc": "All comments from your channels in one place. Reply, tag and moderate without the chaos.",
+      "tag": "engagement"
+    },
+    "ai": {
+      "title": "AI for captions and replies",
+      "desc": "Natural suggestions for captions, hashtags and comment replies — you approve them.",
+      "tag": "AI assistant"
+    },
+    "competitors": {
+      "title": "Competitor analysis",
+      "desc": "Add your rivals' profiles, compare growth rates and see who in your niche is growing fastest.",
+      "tag": "intelligence"
+    }
+  },
+  "howItWorks": {
+    "eyebrow": "How it works",
+    "title": "From file to published in three steps",
+    "step1": {
+      "title": "Add your content",
+      "desc": "Upload a video or graphic, or import a project straight from Canva. One file, one base caption."
+    },
+    "step2": {
+      "title": "Tailor it to each platform",
+      "desc": "Pick your channels and adapt the content for each one. AI suggests captions and hashtags for every format."
+    },
+    "step3": {
+      "title": "Schedule and publish",
+      "desc": "Set a time in the calendar or publish right away. You see the status and any errors in real time."
+    }
+  },
+  "analytics": {
+    "eyebrow": "Growth and competition",
+    "title": "See whether you're growing faster than the rest",
+    "subtitle": "Daily snapshots of followers and subscribers, comparisons with your competitors and alerts when someone speeds up or when your channel slows down.",
+    "feature1": "Track followers and subscribers day by day",
+    "feature2": "A ranking of profiles in your niche by growth rate",
+    "feature3": "Alerts for sudden growth, drops and anomalies",
+    "feature4": "Export data to CSV, with PDF reports on higher plans",
+    "demoTitle": "Polish media in Belgium · Instagram",
+    "demoRange": "30 days",
+    "you": "You",
+    "demoFootnote": "Your pace: +39 followers/day — the highest in the group"
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "A simple plan for every stage",
+    "subtitle": "Start for free. Pay only when you need more channels and automation.",
+    "perMonth": "zł / mo.",
+    "popular": "Most popular",
+    "starter": {
+      "name": "Starter",
+      "desc": "For a single creator taking their first steps.",
+      "f1": "2 connected channels",
+      "f2": "Calendar and scheduling",
+      "f3": "Comment inbox",
+      "f4": "Basic analytics"
+    },
+    "pro": {
+      "name": "Pro",
+      "desc": "For active creators and small newsrooms.",
+      "cta": "Choose Pro",
+      "f1": "All 4 platforms",
+      "f2": "Evergreen auto-reposting",
+      "f3": "AI: captions, hashtags, replies",
+      "f4": "Competitor analysis + alerts",
+      "f5": "Canva integration"
+    },
+    "agency": {
+      "name": "Agency",
+      "desc": "For teams managing multiple brands.",
+      "f1": "Multiple workspaces",
+      "f2": "Roles and client approval",
+      "f3": "PDF reports and exports",
+      "f4": "Activity history and audit",
+      "f5": "Priority support"
+    }
+  },
+  "finalCta": {
+    "title": "Prepare once. Publish everywhere.",
+    "subtitle": "Create an account in minutes and watch your channels grow from one place."
+  },
+  "footer": {
+    "tagline": "The web operations hub for social media. Publishing, scheduling, comments, AI and competitor analysis in one dashboard.",
+    "productHeading": "Product",
+    "roadmap": "Roadmap",
+    "companyHeading": "Company",
+    "about": "About us",
+    "contact": "Contact",
+    "blog": "Blog",
+    "careers": "Careers",
+    "supportHeading": "Support",
+    "help": "Help",
+    "status": "Status",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "copyright": "© 2026 tagv.io. All rights reserved.",
+    "madeIn": "Made in Belgium 🇧🇪 for creators and newsrooms"
+  },
+  "offline": {
+    "title": "No internet connection",
+    "message": "We couldn't load this page. Check your connection and try again.",
+    "retry": "Try again"
+  },
+  "calendar": {
+    "missingToken": "Missing shared calendar token.",
+    "loadError": "Could not load shared calendar.",
+    "loading": "Loading shared calendar...",
+    "defaultWorkspace": "Shared calendar",
+    "defaultShareName": "Client review",
+    "intro": "Review scheduled posts and approve pending content.",
+    "passwordPlaceholder": "Password, if required",
+    "postApproved": "Post approved.",
+    "postRejected": "Post rejected.",
+    "decisionFailed": "Decision failed.",
+    "nameAndCommentRequired": "Please enter your name and a comment before submitting.",
+    "commentSubmitted": "Comment submitted.",
+    "commentFailed": "Comment failed.",
+    "scheduledPosts": "Scheduled posts",
+    "noScheduledPosts": "No scheduled posts are available in this shared view.",
+    "waitingApproval": "Waiting for approval",
+    "noPendingApprovals": "No posts are waiting for approval.",
+    "commentPlaceholder": "Optional comment for approve/reject",
+    "approve": "Approve",
+    "reject": "Reject",
+    "leaveCommentTitle": "Leave a comment (without approving or rejecting)",
+    "yourNamePlaceholder": "Your name",
+    "yourCommentPlaceholder": "Your comment",
+    "send": "Send",
+    "noPreviewText": "No preview text",
+    "untitledPost": "Untitled post"
+  }
+}

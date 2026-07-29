@@ -1,0 +1,189 @@
+{
+  "nav": {
+    "features": "Fonctionnalités",
+    "platforms": "Plateformes",
+    "howItWorks": "Comment ça marche",
+    "pricing": "Tarifs",
+    "login": "Se connecter",
+    "tryFree": "Essayer gratuitement",
+    "menu": "Menu"
+  },
+  "cta": {
+    "startFree": "Commencer gratuitement",
+    "seeHow": "Voir comment ça marche",
+    "bookDemo": "Réserver une démo",
+    "contactUs": "Nous contacter"
+  },
+  "hero": {
+    "badge": "Publication · planification · commentaires · croissance",
+    "titleLine1": "Un seul contenu.",
+    "titleLine2": "Tous les canaux.",
+    "titleLine3": "Un contrôle total.",
+    "subtitle": "Préparez votre contenu une seule fois, adaptez-le à chaque plateforme et publiez sur Facebook, Instagram, TikTok et YouTube — le tout depuis un seul tableau de bord. Planifiez dans le calendrier, répondez aux commentaires avec l'IA et voyez qui, dans votre créneau, croît le plus vite.",
+    "socialProof": "Adopté par des rédactions et créateurs gérant plus de 120 000 abonnés"
+  },
+  "visual": {
+    "baseMaterial": "contenu de base",
+    "cardTitle": "Nouvelles restrictions de circulation à Bruxelles",
+    "cardMeta": "reels_bxl.mp4 · 9:16",
+    "statusPublished": "▲ publié",
+    "statusReels": "▲ Reels",
+    "statusQueued": "▲ en file d'attente",
+    "statusShort": "▲ Short"
+  },
+  "logoStrip": {
+    "publishOn": "Publier sur :"
+  },
+  "features": {
+    "eyebrow": "Fonctionnalités",
+    "title": "Tout ce dont vous avez besoin, dans un seul tableau de bord",
+    "subtitle": "Fini de jongler entre les applications. De l'idée à l'analyse de vos résultats, en passant par la publication.",
+    "multiPlatform": {
+      "title": "Publication multiplateforme",
+      "desc": "Ajoutez votre contenu une fois et adaptez la légende, les hashtags et la vignette séparément pour chaque canal.",
+      "tag": "cross-posting"
+    },
+    "calendar": {
+      "title": "Calendrier et file d'attente",
+      "desc": "Planifiez vos publications dans les vues mois et semaine. La file d'attente garantit que rien ne sort du planning.",
+      "tag": "planificateur"
+    },
+    "evergreen": {
+      "title": "Republication evergreen automatique",
+      "desc": "Vos meilleurs contenus reviennent automatiquement selon des règles — avec une protection anti-spam intégrée.",
+      "tag": "automatisation"
+    },
+    "inbox": {
+      "title": "Boîte de réception de commentaires partagée",
+      "desc": "Tous les commentaires de vos canaux au même endroit. Répondez, étiquetez et modérez sans le chaos.",
+      "tag": "engagement"
+    },
+    "ai": {
+      "title": "IA pour les légendes et les réponses",
+      "desc": "Des suggestions naturelles de légendes, de hashtags et de réponses aux commentaires — vous les approuvez.",
+      "tag": "assistant IA"
+    },
+    "competitors": {
+      "title": "Analyse des concurrents",
+      "desc": "Ajoutez les profils de vos rivaux, comparez les taux de croissance et voyez qui, dans votre créneau, croît le plus vite.",
+      "tag": "intelligence"
+    }
+  },
+  "howItWorks": {
+    "eyebrow": "Comment ça marche",
+    "title": "Du fichier à la publication en trois étapes",
+    "step1": {
+      "title": "Ajoutez votre contenu",
+      "desc": "Téléversez une vidéo ou un graphique, ou importez un projet directement depuis Canva. Un fichier, une légende de base."
+    },
+    "step2": {
+      "title": "Adaptez-le à chaque plateforme",
+      "desc": "Choisissez vos canaux et adaptez le contenu à chacun. L'IA suggère des légendes et des hashtags pour chaque format."
+    },
+    "step3": {
+      "title": "Planifiez et publiez",
+      "desc": "Définissez une heure dans le calendrier ou publiez immédiatement. Vous voyez le statut et les éventuelles erreurs en temps réel."
+    }
+  },
+  "analytics": {
+    "eyebrow": "Croissance et concurrence",
+    "title": "Voyez si vous grandissez plus vite que les autres",
+    "subtitle": "Des instantanés quotidiens des abonnés, des comparaisons avec vos concurrents et des alertes lorsque quelqu'un accélère ou lorsque votre canal ralentit.",
+    "feature1": "Suivez les abonnés jour après jour",
+    "feature2": "Un classement des profils de votre créneau par taux de croissance",
+    "feature3": "Des alertes pour les croissances soudaines, les baisses et les anomalies",
+    "feature4": "Exportez les données en CSV, avec des rapports PDF sur les forfaits supérieurs",
+    "demoTitle": "Médias polonais en Belgique · Instagram",
+    "demoRange": "30 jours",
+    "you": "Vous",
+    "demoFootnote": "Votre rythme : +39 abonnés/jour — le plus élevé du groupe"
+  },
+  "pricing": {
+    "eyebrow": "Tarifs",
+    "title": "Un forfait simple pour chaque étape",
+    "subtitle": "Commencez gratuitement. Ne payez que lorsque vous avez besoin de plus de canaux et d'automatisation.",
+    "perMonth": "zł / mois",
+    "popular": "Le plus populaire",
+    "starter": {
+      "name": "Starter",
+      "desc": "Pour un créateur solo qui fait ses premiers pas.",
+      "f1": "2 canaux connectés",
+      "f2": "Calendrier et planification",
+      "f3": "Boîte de réception de commentaires",
+      "f4": "Analyses de base"
+    },
+    "pro": {
+      "name": "Pro",
+      "desc": "Pour les créateurs actifs et les petites rédactions.",
+      "cta": "Choisir Pro",
+      "f1": "Les 4 plateformes",
+      "f2": "Republication evergreen automatique",
+      "f3": "IA : légendes, hashtags, réponses",
+      "f4": "Analyse des concurrents + alertes",
+      "f5": "Intégration Canva"
+    },
+    "agency": {
+      "name": "Agency",
+      "desc": "Pour les équipes qui gèrent plusieurs marques.",
+      "f1": "Espaces de travail multiples",
+      "f2": "Rôles et approbation client",
+      "f3": "Rapports PDF et exports",
+      "f4": "Historique d'activité et audit",
+      "f5": "Support prioritaire"
+    }
+  },
+  "finalCta": {
+    "title": "Préparez une fois. Publiez partout.",
+    "subtitle": "Créez un compte en quelques minutes et regardez vos canaux croître depuis un seul endroit."
+  },
+  "footer": {
+    "tagline": "Le centre d'opérations web pour les réseaux sociaux. Publication, planification, commentaires, IA et analyse des concurrents dans un seul tableau de bord.",
+    "productHeading": "Produit",
+    "roadmap": "Feuille de route",
+    "companyHeading": "Entreprise",
+    "about": "À propos",
+    "contact": "Contact",
+    "blog": "Blog",
+    "careers": "Carrières",
+    "supportHeading": "Support",
+    "help": "Aide",
+    "status": "Statut",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation",
+    "copyright": "© 2026 tagv.io. Tous droits réservés.",
+    "madeIn": "Conçu en Belgique 🇧🇪 pour les créateurs et les rédactions"
+  },
+  "offline": {
+    "title": "Aucune connexion internet",
+    "message": "Nous n'avons pas pu charger cette page. Vérifiez votre connexion et réessayez.",
+    "retry": "Réessayer"
+  },
+  "calendar": {
+    "missingToken": "Jeton de calendrier partagé manquant.",
+    "loadError": "Impossible de charger le calendrier partagé.",
+    "loading": "Chargement du calendrier partagé...",
+    "defaultWorkspace": "Calendrier partagé",
+    "defaultShareName": "Révision client",
+    "intro": "Examinez les publications planifiées et approuvez le contenu en attente.",
+    "passwordPlaceholder": "Mot de passe, si requis",
+    "postApproved": "Publication approuvée.",
+    "postRejected": "Publication rejetée.",
+    "decisionFailed": "Échec de la décision.",
+    "nameAndCommentRequired": "Veuillez saisir votre nom et un commentaire avant de soumettre.",
+    "commentSubmitted": "Commentaire soumis.",
+    "commentFailed": "Échec du commentaire.",
+    "scheduledPosts": "Publications planifiées",
+    "noScheduledPosts": "Aucune publication planifiée n'est disponible dans cette vue partagée.",
+    "waitingApproval": "En attente d'approbation",
+    "noPendingApprovals": "Aucune publication en attente d'approbation.",
+    "commentPlaceholder": "Commentaire facultatif pour approuver/rejeter",
+    "approve": "Approuver",
+    "reject": "Rejeter",
+    "leaveCommentTitle": "Laisser un commentaire (sans approuver ni rejeter)",
+    "yourNamePlaceholder": "Votre nom",
+    "yourCommentPlaceholder": "Votre commentaire",
+    "send": "Envoyer",
+    "noPreviewText": "Aucun texte d'aperçu",
+    "untitledPost": "Publication sans titre"
+  }
+}
