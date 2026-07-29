@@ -1,0 +1,39 @@
+{
+  "title": "Audit Logs",
+  "backToDashboard": "Dashboard",
+  "exportCsv": "Export CSV",
+  "exporting": "Exporting…",
+  "adminOnly": "Admin only",
+  "errorLoad": "Failed to load audit logs.",
+  "errorAccessDenied": "Only workspace owners and admins can view audit logs.",
+  "errorExport": "Failed to export audit logs.",
+  "filterByAction": "Filter by action",
+  "actionPlaceholder": "e.g. content_item.created",
+  "entityType": "Entity type",
+  "allEntityTypes": "All entity types",
+  "apply": "Apply",
+  "clear": "Clear",
+  "totalEntries": "{count} total entries",
+  "groups": {
+    "allActions": "All actions",
+    "workspace": "Workspace",
+    "members": "Members",
+    "socialAccounts": "Social Accounts",
+    "content": "Content",
+    "publishing": "Publishing"
+  },
+  "emptyTitle": "No audit logs found",
+  "emptyDescription": "Try changing the filters or check back after performing some actions.",
+  "th": {
+    "action": "Action",
+    "entity": "Entity",
+    "user": "User",
+    "time": "Time"
+  },
+  "system": "system",
+  "entityId": "Entity ID",
+  "email": "Email",
+  "before": "Before",
+  "after": "After",
+  "showing": "Showing {from}–{to} of {total}"
+}

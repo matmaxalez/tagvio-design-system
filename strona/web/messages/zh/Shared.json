@@ -1,0 +1,35 @@
+{
+  "calendar": {
+    "missingToken": "缺少共享日历令牌。",
+    "loadError": "无法加载共享日历。",
+    "loading": "正在加载共享日历...",
+    "defaultWorkspace": "共享日历",
+    "defaultShareName": "客户审核",
+    "intro": "审核已排期的帖子并批准待处理的内容。",
+    "passwordPlaceholder": "密码（如需要）",
+    "postApproved": "帖子已批准。",
+    "postRejected": "帖子已拒绝。",
+    "decisionFailed": "决定失败。",
+    "nameAndCommentRequired": "请在提交前输入您的姓名和评论。",
+    "commentSubmitted": "评论已提交。",
+    "commentFailed": "评论失败。",
+    "scheduledPosts": "已排期帖子",
+    "noScheduledPosts": "此共享视图中没有可用的已排期帖子。",
+    "waitingApproval": "等待审批",
+    "noPendingApprovals": "没有帖子等待审批。",
+    "commentPlaceholder": "批准/拒绝的可选评论",
+    "approve": "批准",
+    "reject": "拒绝",
+    "leaveCommentTitle": "留下评论（不批准或拒绝）",
+    "yourNamePlaceholder": "您的姓名",
+    "yourCommentPlaceholder": "您的评论",
+    "send": "发送",
+    "noPreviewText": "没有预览文本",
+    "untitledPost": "未命名帖子"
+  },
+  "offline": {
+    "title": "无网络连接",
+    "message": "我们无法加载此页面。请检查您的连接并重试。",
+    "retry": "重试"
+  }
+}

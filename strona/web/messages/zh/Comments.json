@@ -1,0 +1,34 @@
+{
+  "title": "评论",
+  "subtitle": "审核并回复来自已连接 YouTube 账号的评论。",
+  "connectedAccountsTitle": "已连接的 YouTube 账号",
+  "noAccounts": "没有已连接的 YouTube 账号。请在“社交账号”下连接一个。",
+  "syncing": "正在同步…",
+  "sync": "同步",
+  "syncSuccess": "已同步 {count, plural, =0 {没有评论} other {# 条评论}}。",
+  "syncErrors": "（{count, plural, other {# 个错误}}）",
+  "syncError": "同步评论失败。",
+  "suggestError": "建议回复失败。",
+  "replySent": "回复已发送。",
+  "replyError": "发送回复失败。",
+  "emptyTitle": "没有评论。",
+  "emptyHint": "在上方同步一个 YouTube 账号。",
+  "yourReply": "您的回复：",
+  "replyPlaceholder": "撰写回复…",
+  "sending": "正在发送…",
+  "sendReply": "发送回复",
+  "generating": "正在生成…",
+  "suggestReply": "AI：建议回复",
+  "sentimentTitle": "情感：{sentiment}",
+  "tabs": {
+    "all": "全部",
+    "unread": "未读",
+    "read": "已读",
+    "replied": "已回复"
+  },
+  "sentiment": {
+    "positive": "正面",
+    "negative": "负面",
+    "neutral": "中性"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "calendar": {
+    "missingToken": "Missing shared calendar token.",
+    "loadError": "Could not load shared calendar.",
+    "loading": "Loading shared calendar...",
+    "defaultWorkspace": "Shared calendar",
+    "defaultShareName": "Client review",
+    "intro": "Review scheduled posts and approve pending content.",
+    "passwordPlaceholder": "Password, if required",
+    "postApproved": "Post approved.",
+    "postRejected": "Post rejected.",
+    "decisionFailed": "Decision failed.",
+    "nameAndCommentRequired": "Please enter your name and a comment before submitting.",
+    "commentSubmitted": "Comment submitted.",
+    "commentFailed": "Comment failed.",
+    "scheduledPosts": "Scheduled posts",
+    "noScheduledPosts": "No scheduled posts are available in this shared view.",
+    "waitingApproval": "Waiting for approval",
+    "noPendingApprovals": "No posts are waiting for approval.",
+    "commentPlaceholder": "Optional comment for approve/reject",
+    "approve": "Approve",
+    "reject": "Reject",
+    "leaveCommentTitle": "Leave a comment (without approving or rejecting)",
+    "yourNamePlaceholder": "Your name",
+    "yourCommentPlaceholder": "Your comment",
+    "send": "Send",
+    "noPreviewText": "No preview text",
+    "untitledPost": "Untitled post"
+  },
+  "offline": {
+    "title": "No internet connection",
+    "message": "We couldn't load this page. Check your connection and try again.",
+    "retry": "Try again"
+  }
+}

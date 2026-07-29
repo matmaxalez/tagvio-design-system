@@ -1,0 +1,12 @@
+{
+  "atLimit": "已达到套餐上限：{label}（{used}/{limit}）。",
+  "nearLimit": "接近套餐上限：{label}（{used}/{limit}）。",
+  "managePlan": "管理套餐",
+  "usage": {
+    "members": "团队成员",
+    "socialAccounts": "社交账号",
+    "storageMb": "存储空间",
+    "aiGenerations": "AI 生成",
+    "scheduledPosts": "已排期帖子"
+  }
+}
