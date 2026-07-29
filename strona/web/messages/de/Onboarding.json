@@ -1,0 +1,26 @@
+{
+  "welcome": {
+    "title": "Willkommen bei Tagv",
+    "body": "Dein Arbeitsbereich <strong>{workspace}</strong> ist bereit — lass uns alles einrichten.",
+    "duration": "Dauert etwa 2 Minuten",
+    "start": "Loslegen"
+  },
+  "skip": "Überspringen",
+  "social": {
+    "title": "Social-Media-Konten verbinden",
+    "body": "Verbinde deine Social-Media-Profile, um Beiträge über alle Kanäle an einem Ort zu veröffentlichen und zu planen.",
+    "hint": "<strong>Tipp:</strong> Du kannst jederzeit weitere Konten in den Einstellungen hinzufügen.",
+    "connect": "Konten verbinden"
+  },
+  "later": "Später",
+  "team": {
+    "title": "Team einladen",
+    "body": "Arbeite mit deinem Team zusammen. Lade Kollegen ein, um gemeinsam Inhalte zu erstellen, freizugeben und zu planen.",
+    "invite": "Teammitglieder einladen"
+  },
+  "done": {
+    "title": "Alles bereit",
+    "body": "Alles ist bereit. Erstelle deinen ersten Beitrag und beginne mit der Veröffentlichung in deinen Kanälen.",
+    "createPost": "Ersten Beitrag erstellen"
+  }
+}

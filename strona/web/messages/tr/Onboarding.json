@@ -1,0 +1,26 @@
+{
+  "welcome": {
+    "title": "Tagv'a hoş geldiniz",
+    "body": "<strong>{workspace}</strong> çalışma alanınız hazır — hadi her şeyi ayarlayalım.",
+    "duration": "Yaklaşık 2 dakika sürer",
+    "start": "Başla"
+  },
+  "skip": "Atla",
+  "social": {
+    "title": "Sosyal hesaplarınızı bağlayın",
+    "body": "Tüm kanallarınıza gönderi yayınlamak ve zamanlamak için sosyal profillerinizi tek bir yerden bağlayın.",
+    "hint": "<strong>İpucu:</strong> istediğiniz zaman ayarlardan daha fazla hesap ekleyebilirsiniz.",
+    "connect": "Hesapları bağla"
+  },
+  "later": "Daha sonra",
+  "team": {
+    "title": "Ekibinizi davet edin",
+    "body": "Ekip arkadaşlarınızla birlikte çalışın. İçerik, onaylar ve zamanlama konusunda iş birliği yapmaları için onları davet edin.",
+    "invite": "Ekip üyelerini davet et"
+  },
+  "done": {
+    "title": "Her şey hazır",
+    "body": "Her şey hazır. İlk gönderinizi oluşturun ve kanallarınızda yayınlamaya başlayın.",
+    "createPost": "İlk gönderiyi oluştur"
+  }
+}

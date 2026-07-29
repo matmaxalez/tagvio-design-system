@@ -1,0 +1,102 @@
+{
+  "title": "لوحة التحكم",
+  "welcome": "مرحبًا بعودتك، {name}! أدر منشوراتك وتحليلاتك في مكان واحد.",
+  "loadingDashboard": "جارٍ تحميل لوحة التحكم...",
+  "errors": {
+    "loadFailed": "فشل تحميل لوحة التحكم. يُرجى المحاولة مرة أخرى.",
+    "workspaceCreateFailed": "تعذّر إنشاء مساحة العمل.",
+    "inviteFailed": "تعذّر حفظ الدعوة.",
+    "roleUpdateFailed": "تعذّر تحديث دور العضو.",
+    "removeMemberFailed": "تعذّر إزالة العضو.",
+    "retryFailed": "فشلت إعادة محاولة النشر."
+  },
+  "setup": {
+    "welcomeTitle": "مرحبًا بك في Tagv!",
+    "welcomeSubtitle": "أنشئ مساحة عملك الأولى لبدء جدولة المحتوى.",
+    "workspaceNameLabel": "اسم مساحة العمل",
+    "workspaceNamePlaceholder": "مثال: My Company",
+    "timezoneLabel": "المنطقة الزمنية الافتراضية",
+    "creating": "جارٍ إنشاء مساحة العمل...",
+    "getStarted": "ابدأ الآن"
+  },
+  "quickActions": {
+    "contentStudio": "استوديو المحتوى",
+    "createPost": "إنشاء منشور",
+    "mediaLibrary": "مكتبة الوسائط",
+    "uploadFile": "رفع ملف",
+    "socialAccounts": "حسابات التواصل الاجتماعي",
+    "connectChannel": "ربط قناة",
+    "publishingCalendar": "تقويم النشر",
+    "openCalendar": "فتح التقويم"
+  },
+  "checklist": {
+    "heading": "قائمة مهام البدء",
+    "hide": "إخفاء القائمة",
+    "show": "عرض القائمة",
+    "done": "تم",
+    "pending": "معلّق",
+    "start": "ابدأ",
+    "steps": {
+      "createWorkspace": "إنشاء مساحة عمل",
+      "connectProfile": "ربط ملف شخصي",
+      "uploadMedia": "رفع وسائط",
+      "draftVariant": "مسودة نسخة",
+      "schedulePost": "جدولة منشور"
+    }
+  },
+  "failures": {
+    "heading": "حالات فشل النشر النشطة ({count})",
+    "failedAt": "فشل في",
+    "retrying": "جارٍ إعادة المحاولة...",
+    "queueDetails": "تفاصيل قائمة الانتظار"
+  },
+  "queue": {
+    "heading": "قائمة الانتظار القادمة",
+    "empty": "لا توجد منشورات قادمة في قائمة الانتظار.",
+    "scheduleVariant": "جدولة نسخة",
+    "colSchedule": "الجدول",
+    "colTitle": "العنوان",
+    "colPlatform": "المنصة",
+    "colStatus": "الحالة"
+  },
+  "media": {
+    "heading": "التحميلات الأخيرة",
+    "manage": "إدارة الوسائط",
+    "empty": "لم تُرفع أي وسائط بعد.",
+    "upload": "رفع وسائط",
+    "video": "فيديو"
+  },
+  "profiles": {
+    "heading": "الملفات الشخصية المتصلة",
+    "manage": "إدارة",
+    "empty": "لا توجد حسابات تواصل اجتماعي متصلة.",
+    "connect": "ربط ملف شخصي"
+  },
+  "team": {
+    "heading": "إعدادات الفريق",
+    "noMembers": "لم يُحمَّل أي أعضاء.",
+    "you": "(أنت)",
+    "remove": "إزالة",
+    "inviteMember": "دعوة عضو",
+    "emailPlaceholder": "email@example.com",
+    "inviteRole": "دور الدعوة",
+    "savedMessage": "تم حفظ الدعوة! شارك هذا الرابط مع المستخدم للسماح له بالانضمام:",
+    "copyLink": "نسخ الرابط",
+    "inviting": "جارٍ الدعوة...",
+    "sendInvitation": "إرسال الدعوة"
+  },
+  "workspaces": {
+    "heading": "مساحات العمل ({count})",
+    "newNameLabel": "اسم مساحة العمل الجديدة",
+    "newNamePlaceholder": "مثال: مساحة عملي التالية",
+    "timezoneLabel": "المنطقة الزمنية",
+    "creating": "جارٍ الإنشاء...",
+    "create": "إنشاء مساحة عمل"
+  },
+  "roles": {
+    "owner": "المالك",
+    "admin": "المسؤول",
+    "editor": "المحرّر",
+    "viewer": "المشاهد"
+  }
+}

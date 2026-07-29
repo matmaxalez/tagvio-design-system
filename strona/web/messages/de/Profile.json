@@ -1,0 +1,18 @@
+{
+  "pageTitle": "Dein Profil",
+  "pageDescription": "Verwalte deine persönlichen Daten, dein Passwort und die Sicherheitseinstellungen deines Kontos.",
+  "loading": "Profil wird geladen…",
+  "profileCardTitle": "Profildaten",
+  "emailLabel": "E-Mail-Adresse (kann nicht geändert werden)",
+  "nameLabel": "Vor- und Nachname / Name",
+  "profileSuccess": "Profildaten erfolgreich aktualisiert.",
+  "updateError": "Profil konnte nicht aktualisiert werden.",
+  "saveChanges": "Änderungen speichern",
+  "changePassword": "Passwort ändern",
+  "currentPasswordLabel": "Aktuelles Passwort",
+  "newPasswordLabel": "Neues Passwort",
+  "confirmPasswordLabel": "Neues Passwort bestätigen",
+  "passwordMismatch": "Die neuen Passwörter stimmen nicht überein.",
+  "passwordChangeError": "Passwort konnte nicht geändert werden.",
+  "passwordSuccess": "Passwort erfolgreich geändert."
+}

@@ -1,0 +1,12 @@
+{
+  "atLimit": "Достигнут лимит плана: {label} ({used}/{limit}).",
+  "nearLimit": "Приближение к лимиту плана: {label} ({used}/{limit}).",
+  "managePlan": "Управлять планом",
+  "usage": {
+    "members": "участников команды",
+    "socialAccounts": "аккаунтов соцсетей",
+    "storageMb": "объём хранилища",
+    "aiGenerations": "генераций ИИ",
+    "scheduledPosts": "запланированных публикаций"
+  }
+}

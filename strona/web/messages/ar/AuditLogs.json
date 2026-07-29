@@ -1,0 +1,39 @@
+{
+  "title": "سجلّات التدقيق",
+  "backToDashboard": "لوحة التحكم",
+  "exportCsv": "تصدير CSV",
+  "exporting": "جارٍ التصدير…",
+  "adminOnly": "للمسؤولين فقط",
+  "errorLoad": "فشل تحميل سجلّات التدقيق.",
+  "errorAccessDenied": "يمكن لمالكي مساحة العمل والمسؤولين فقط عرض سجلّات التدقيق.",
+  "errorExport": "فشل تصدير سجلّات التدقيق.",
+  "filterByAction": "تصفية حسب الإجراء",
+  "actionPlaceholder": "مثال: content_item.created",
+  "entityType": "نوع الكيان",
+  "allEntityTypes": "جميع أنواع الكيانات",
+  "apply": "تطبيق",
+  "clear": "مسح",
+  "totalEntries": "{count} إدخال إجمالًا",
+  "groups": {
+    "allActions": "جميع الإجراءات",
+    "workspace": "مساحة العمل",
+    "members": "الأعضاء",
+    "socialAccounts": "حسابات التواصل الاجتماعي",
+    "content": "المحتوى",
+    "publishing": "النشر"
+  },
+  "emptyTitle": "لم يُعثر على سجلّات تدقيق",
+  "emptyDescription": "حاول تغيير عوامل التصفية أو تحقّق لاحقًا بعد تنفيذ بعض الإجراءات.",
+  "th": {
+    "action": "الإجراء",
+    "entity": "الكيان",
+    "user": "المستخدم",
+    "time": "الوقت"
+  },
+  "system": "النظام",
+  "entityId": "معرّف الكيان",
+  "email": "البريد الإلكتروني",
+  "before": "قبل",
+  "after": "بعد",
+  "showing": "عرض {from}–{to} من {total}"
+}

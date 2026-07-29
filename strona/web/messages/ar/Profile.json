@@ -1,0 +1,18 @@
+{
+  "pageTitle": "ملفك الشخصي",
+  "pageDescription": "أدر معلوماتك الشخصية وكلمة المرور وإعدادات أمان الحساب.",
+  "loading": "جارٍ تحميل الملف الشخصي…",
+  "profileCardTitle": "تفاصيل الملف الشخصي",
+  "emailLabel": "عنوان البريد الإلكتروني (لا يمكن تغييره)",
+  "nameLabel": "الاسم الكامل / الاسم",
+  "profileSuccess": "تم تحديث تفاصيل الملف الشخصي بنجاح.",
+  "updateError": "فشل تحديث الملف الشخصي.",
+  "saveChanges": "حفظ التغييرات",
+  "changePassword": "تغيير كلمة المرور",
+  "currentPasswordLabel": "كلمة المرور الحالية",
+  "newPasswordLabel": "كلمة المرور الجديدة",
+  "confirmPasswordLabel": "تأكيد كلمة المرور الجديدة",
+  "passwordMismatch": "كلمتا المرور الجديدتان غير متطابقتين.",
+  "passwordChangeError": "فشل تغيير كلمة المرور.",
+  "passwordSuccess": "تم تغيير كلمة المرور بنجاح."
+}

@@ -1,0 +1,18 @@
+{
+  "pageTitle": "Ваш профиль",
+  "pageDescription": "Управляйте личной информацией, паролем и настройками безопасности аккаунта.",
+  "loading": "Загрузка профиля…",
+  "profileCardTitle": "Данные профиля",
+  "emailLabel": "Адрес email (нельзя изменить)",
+  "nameLabel": "Полное имя / Имя",
+  "profileSuccess": "Данные профиля успешно обновлены.",
+  "updateError": "Не удалось обновить профиль.",
+  "saveChanges": "Сохранить изменения",
+  "changePassword": "Сменить пароль",
+  "currentPasswordLabel": "Текущий пароль",
+  "newPasswordLabel": "Новый пароль",
+  "confirmPasswordLabel": "Подтвердите новый пароль",
+  "passwordMismatch": "Новые пароли не совпадают.",
+  "passwordChangeError": "Не удалось сменить пароль.",
+  "passwordSuccess": "Пароль успешно изменён."
+}

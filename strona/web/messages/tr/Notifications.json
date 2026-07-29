@@ -1,0 +1,19 @@
+{
+  "title": "Bildirimler",
+  "markAllRead": "Tümünü okundu işaretle",
+  "clearRead": "Okunmuşları temizle",
+  "empty": "Bildirim yok",
+  "markRead": "Okundu işaretle",
+  "push": {
+    "title": "Anlık bildirimler",
+    "description": "Tagv açık olmasa bile önemli etkinliklerden haberdar olun.",
+    "enabled": "Anlık bildirimler etkin",
+    "disabled": "Anlık bildirimler devre dışı",
+    "enable": "Etkinleştir",
+    "disable": "Devre dışı bırak",
+    "notConfigured": "Anlık bildirimler yapılandırılmadı.",
+    "permissionDenied": "Bildirim izni reddedildi.",
+    "enableFailed": "Anlık bildirimler etkinleştirilemedi.",
+    "disableFailed": "Anlık bildirimler devre dışı bırakılamadı."
+  }
+}

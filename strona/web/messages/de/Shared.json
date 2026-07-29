@@ -1,0 +1,35 @@
+{
+  "calendar": {
+    "missingToken": "Token für den geteilten Kalender fehlt.",
+    "loadError": "Der geteilte Kalender konnte nicht geladen werden.",
+    "loading": "Geteilter Kalender wird geladen...",
+    "defaultWorkspace": "Geteilter Kalender",
+    "defaultShareName": "Kundenfreigabe",
+    "intro": "Überprüfe geplante Beiträge und gib ausstehende Inhalte frei.",
+    "passwordPlaceholder": "Passwort, falls erforderlich",
+    "postApproved": "Beitrag freigegeben.",
+    "postRejected": "Beitrag abgelehnt.",
+    "decisionFailed": "Entscheidung fehlgeschlagen.",
+    "nameAndCommentRequired": "Bitte gib deinen Namen und einen Kommentar ein, bevor du absendest.",
+    "commentSubmitted": "Kommentar abgesendet.",
+    "commentFailed": "Kommentar fehlgeschlagen.",
+    "scheduledPosts": "Geplante Beiträge",
+    "noScheduledPosts": "In dieser geteilten Ansicht sind keine geplanten Beiträge verfügbar.",
+    "waitingApproval": "Warten auf Freigabe",
+    "noPendingApprovals": "Kein Beitrag wartet auf Freigabe.",
+    "commentPlaceholder": "Optionaler Kommentar zum Freigeben/Ablehnen",
+    "approve": "Freigeben",
+    "reject": "Ablehnen",
+    "leaveCommentTitle": "Hinterlasse einen Kommentar (ohne Freigabe oder Ablehnung)",
+    "yourNamePlaceholder": "Dein Name",
+    "yourCommentPlaceholder": "Dein Kommentar",
+    "send": "Senden",
+    "noPreviewText": "Kein Vorschautext",
+    "untitledPost": "Beitrag ohne Titel"
+  },
+  "offline": {
+    "title": "Keine Internetverbindung",
+    "message": "Diese Seite konnte nicht geladen werden. Überprüfe deine Verbindung und versuche es erneut.",
+    "retry": "Erneut versuchen"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "title": "Dashboard",
+  "welcome": "Willkommen zurück, {name}! Verwalten Sie Ihre Veröffentlichungen und Analysen an einem Ort.",
+  "loadingDashboard": "Dashboard wird geladen...",
+  "errors": {
+    "loadFailed": "Das Dashboard konnte nicht geladen werden. Bitte versuchen Sie es erneut.",
+    "workspaceCreateFailed": "Der Arbeitsbereich konnte nicht erstellt werden.",
+    "inviteFailed": "Die Einladung konnte nicht gespeichert werden.",
+    "roleUpdateFailed": "Die Rolle des Mitglieds konnte nicht aktualisiert werden.",
+    "removeMemberFailed": "Das Mitglied konnte nicht entfernt werden.",
+    "retryFailed": "Die Veröffentlichung konnte nicht erneut versucht werden."
+  },
+  "setup": {
+    "welcomeTitle": "Willkommen bei Tagv!",
+    "welcomeSubtitle": "Erstellen Sie Ihren ersten Arbeitsbereich, um mit der Planung von Inhalten zu beginnen.",
+    "workspaceNameLabel": "Name des Arbeitsbereichs",
+    "workspaceNamePlaceholder": "z. B. My Company",
+    "timezoneLabel": "Standard-Zeitzone",
+    "creating": "Arbeitsbereich wird erstellt...",
+    "getStarted": "Loslegen"
+  },
+  "quickActions": {
+    "contentStudio": "Content-Studio",
+    "createPost": "Beitrag erstellen",
+    "mediaLibrary": "Medienbibliothek",
+    "uploadFile": "Datei hochladen",
+    "socialAccounts": "Social-Media-Konten",
+    "connectChannel": "Kanal verbinden",
+    "publishingCalendar": "Veröffentlichungskalender",
+    "openCalendar": "Kalender öffnen"
+  },
+  "checklist": {
+    "heading": "Erste-Schritte-Checkliste",
+    "hide": "Checkliste ausblenden",
+    "show": "Checkliste anzeigen",
+    "done": "Erledigt",
+    "pending": "Ausstehend",
+    "start": "Starten",
+    "steps": {
+      "createWorkspace": "Arbeitsbereich erstellen",
+      "connectProfile": "Profil verbinden",
+      "uploadMedia": "Medien hochladen",
+      "draftVariant": "Entwurf erstellen",
+      "schedulePost": "Beitrag planen"
+    }
+  },
+  "failures": {
+    "heading": "Aktive Veröffentlichungsfehler ({count})",
+    "failedAt": "Fehlgeschlagen am",
+    "retrying": "Wird wiederholt...",
+    "queueDetails": "Warteschlangendetails"
+  },
+  "queue": {
+    "heading": "Anstehende Warteschlange",
+    "empty": "Keine anstehenden Veröffentlichungen in der Warteschlange.",
+    "scheduleVariant": "Variante planen",
+    "colSchedule": "Zeitplan",
+    "colTitle": "Titel",
+    "colPlatform": "Plattform",
+    "colStatus": "Status"
+  },
+  "media": {
+    "heading": "Zuletzt hochgeladen",
+    "manage": "Medien verwalten",
+    "empty": "Noch keine Medien hochgeladen.",
+    "upload": "Medien hochladen",
+    "video": "VIDEO"
+  },
+  "profiles": {
+    "heading": "Verbundene Profile",
+    "manage": "Verwalten",
+    "empty": "Keine Social-Media-Konten verbunden.",
+    "connect": "Profil verbinden"
+  },
+  "team": {
+    "heading": "Team-Einstellungen",
+    "noMembers": "Keine Mitglieder geladen.",
+    "you": "(Sie)",
+    "remove": "Entfernen",
+    "inviteMember": "Mitglied einladen",
+    "emailPlaceholder": "email@example.com",
+    "inviteRole": "Einladungsrolle",
+    "savedMessage": "Einladung gespeichert! Teilen Sie diesen Link mit dem Benutzer, damit er beitreten kann:",
+    "copyLink": "Link kopieren",
+    "inviting": "Wird gesendet...",
+    "sendInvitation": "Einladung senden"
+  },
+  "workspaces": {
+    "heading": "Arbeitsbereiche ({count})",
+    "newNameLabel": "Name des neuen Arbeitsbereichs",
+    "newNamePlaceholder": "z. B. Mein nächster Arbeitsbereich",
+    "timezoneLabel": "Zeitzone",
+    "creating": "Wird erstellt...",
+    "create": "Arbeitsbereich erstellen"
+  },
+  "roles": {
+    "owner": "Eigentümer",
+    "admin": "Administrator",
+    "editor": "Bearbeiter",
+    "viewer": "Betrachter"
+  }
+}

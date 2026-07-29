@@ -1,0 +1,20 @@
+{
+  "menu": "Menü",
+  "dashboard": "Panel",
+  "contentStudio": "İçerik Stüdyosu",
+  "mediaLibrary": "Medya Kütüphanesi",
+  "calendar": "Takvim",
+  "scheduler": "Sıra Planlayıcı",
+  "analytics": "Analizler",
+  "competitors": "Rakipler",
+  "comments": "Yorumlar",
+  "socialAccounts": "Sosyal Hesaplar",
+  "agency": "Ajans",
+  "settings": "Ayarlar",
+  "approvals": "Onaylar",
+  "auditLogs": "Denetim Kaydı",
+  "activeWorkspace": "Etkin çalışma alanı:",
+  "openMenu": "Menüyü aç",
+  "logout": "Çıkış yap",
+  "loadingPanel": "Panel yükleniyor…"
+}

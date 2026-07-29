@@ -1,0 +1,35 @@
+{
+  "calendar": {
+    "missingToken": "رمز التقويم المشترك مفقود.",
+    "loadError": "تعذّر تحميل التقويم المشترك.",
+    "loading": "جارٍ تحميل التقويم المشترك...",
+    "defaultWorkspace": "التقويم المشترك",
+    "defaultShareName": "مراجعة العميل",
+    "intro": "راجع المنشورات المجدولة ووافق على المحتوى المعلّق.",
+    "passwordPlaceholder": "كلمة المرور، إن لزم الأمر",
+    "postApproved": "تمت الموافقة على المنشور.",
+    "postRejected": "تم رفض المنشور.",
+    "decisionFailed": "فشل القرار.",
+    "nameAndCommentRequired": "يُرجى إدخال اسمك وتعليق قبل الإرسال.",
+    "commentSubmitted": "تم إرسال التعليق.",
+    "commentFailed": "فشل التعليق.",
+    "scheduledPosts": "المنشورات المجدولة",
+    "noScheduledPosts": "لا توجد منشورات مجدولة متاحة في هذا العرض المشترك.",
+    "waitingApproval": "بانتظار الموافقة",
+    "noPendingApprovals": "لا توجد منشورات بانتظار الموافقة.",
+    "commentPlaceholder": "تعليق اختياري للموافقة/الرفض",
+    "approve": "موافقة",
+    "reject": "رفض",
+    "leaveCommentTitle": "اترك تعليقًا (دون موافقة أو رفض)",
+    "yourNamePlaceholder": "اسمك",
+    "yourCommentPlaceholder": "تعليقك",
+    "send": "إرسال",
+    "noPreviewText": "لا يوجد نص معاينة",
+    "untitledPost": "منشور بلا عنوان"
+  },
+  "offline": {
+    "title": "لا يوجد اتصال بالإنترنت",
+    "message": "تعذّر علينا تحميل هذه الصفحة. تحقّق من اتصالك وحاول مرة أخرى.",
+    "retry": "حاول مرة أخرى"
+  }
+}

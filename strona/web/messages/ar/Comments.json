@@ -1,0 +1,34 @@
+{
+  "title": "التعليقات",
+  "subtitle": "راجع تعليقات حسابات YouTube المتصلة وردّ عليها.",
+  "connectedAccountsTitle": "حسابات YouTube المتصلة",
+  "noAccounts": "لا توجد حسابات YouTube متصلة. اربط حسابًا من \"حسابات التواصل الاجتماعي\".",
+  "syncing": "جارٍ المزامنة…",
+  "sync": "مزامنة",
+  "syncSuccess": "تمت مزامنة {count, plural, =0 {لا تعليقات} one {تعليق واحد} two {تعليقين} few {# تعليقات} many {# تعليقًا} other {# تعليق}}.",
+  "syncErrors": "({count, plural, one {خطأ واحد} two {خطآن} few {# أخطاء} many {# خطأً} other {# خطأ}})",
+  "syncError": "فشلت مزامنة التعليقات.",
+  "suggestError": "فشل اقتراح ردّ.",
+  "replySent": "تم إرسال الردّ.",
+  "replyError": "فشل إرسال الردّ.",
+  "emptyTitle": "لا توجد تعليقات.",
+  "emptyHint": "زامن حساب YouTube أعلاه.",
+  "yourReply": "ردّك:",
+  "replyPlaceholder": "اكتب ردًّا…",
+  "sending": "جارٍ الإرسال…",
+  "sendReply": "إرسال الردّ",
+  "generating": "جارٍ الإنشاء…",
+  "suggestReply": "الذكاء الاصطناعي: اقترح ردًّا",
+  "sentimentTitle": "المشاعر: {sentiment}",
+  "tabs": {
+    "all": "الكل",
+    "unread": "غير مقروء",
+    "read": "مقروء",
+    "replied": "تم الردّ"
+  },
+  "sentiment": {
+    "positive": "إيجابي",
+    "negative": "سلبي",
+    "neutral": "محايد"
+  }
+}

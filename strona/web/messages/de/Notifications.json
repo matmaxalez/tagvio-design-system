@@ -1,0 +1,19 @@
+{
+  "title": "Benachrichtigungen",
+  "markAllRead": "Alle als gelesen markieren",
+  "clearRead": "Gelesene löschen",
+  "empty": "Keine Benachrichtigungen",
+  "markRead": "Als gelesen markieren",
+  "push": {
+    "title": "Push-Benachrichtigungen",
+    "description": "Werde über wichtige Aktivitäten benachrichtigt, auch wenn Tagv nicht geöffnet ist.",
+    "enabled": "Push-Benachrichtigungen aktiviert",
+    "disabled": "Push-Benachrichtigungen deaktiviert",
+    "enable": "Aktivieren",
+    "disable": "Deaktivieren",
+    "notConfigured": "Push-Benachrichtigungen sind nicht konfiguriert.",
+    "permissionDenied": "Berechtigung für Benachrichtigungen wurde verweigert.",
+    "enableFailed": "Push-Benachrichtigungen konnten nicht aktiviert werden.",
+    "disableFailed": "Push-Benachrichtigungen konnten nicht deaktiviert werden."
+  }
+}

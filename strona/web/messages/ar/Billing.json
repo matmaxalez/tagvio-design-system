@@ -1,0 +1,12 @@
+{
+  "atLimit": "تم بلوغ حدّ الباقة: {label} ({used}/{limit}).",
+  "nearLimit": "تقترب من حدّ الباقة: {label} ({used}/{limit}).",
+  "managePlan": "إدارة الباقة",
+  "usage": {
+    "members": "أعضاء الفريق",
+    "socialAccounts": "حسابات التواصل الاجتماعي",
+    "storageMb": "مساحة التخزين",
+    "aiGenerations": "عمليات توليد بالذكاء الاصطناعي",
+    "scheduledPosts": "المنشورات المجدولة"
+  }
+}

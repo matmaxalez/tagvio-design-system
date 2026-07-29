@@ -1,0 +1,35 @@
+{
+  "calendar": {
+    "missingToken": "Paylaşılan takvim belirteci eksik.",
+    "loadError": "Paylaşılan takvim yüklenemedi.",
+    "loading": "Paylaşılan takvim yükleniyor...",
+    "defaultWorkspace": "Paylaşılan takvim",
+    "defaultShareName": "Müşteri incelemesi",
+    "intro": "Zamanlanmış gönderileri inceleyin ve bekleyen içeriği onaylayın.",
+    "passwordPlaceholder": "Gerekirse parola",
+    "postApproved": "Gönderi onaylandı.",
+    "postRejected": "Gönderi reddedildi.",
+    "decisionFailed": "Karar başarısız oldu.",
+    "nameAndCommentRequired": "Göndermeden önce lütfen adınızı ve bir yorum girin.",
+    "commentSubmitted": "Yorum gönderildi.",
+    "commentFailed": "Yorum gönderilemedi.",
+    "scheduledPosts": "Zamanlanmış gönderiler",
+    "noScheduledPosts": "Bu paylaşılan görünümde zamanlanmış gönderi yok.",
+    "waitingApproval": "Onay bekliyor",
+    "noPendingApprovals": "Onay bekleyen gönderi yok.",
+    "commentPlaceholder": "Onay/ret için isteğe bağlı yorum",
+    "approve": "Onayla",
+    "reject": "Reddet",
+    "leaveCommentTitle": "Bir yorum bırakın (onaylamadan veya reddetmeden)",
+    "yourNamePlaceholder": "Adınız",
+    "yourCommentPlaceholder": "Yorumunuz",
+    "send": "Gönder",
+    "noPreviewText": "Önizleme metni yok",
+    "untitledPost": "Başlıksız gönderi"
+  },
+  "offline": {
+    "title": "İnternet bağlantısı yok",
+    "message": "Bu sayfayı yükleyemedik. Bağlantınızı kontrol edip tekrar deneyin.",
+    "retry": "Tekrar dene"
+  }
+}

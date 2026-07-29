@@ -1,0 +1,20 @@
+{
+  "menu": "القائمة",
+  "dashboard": "لوحة التحكم",
+  "contentStudio": "استوديو المحتوى",
+  "mediaLibrary": "مكتبة الوسائط",
+  "calendar": "التقويم",
+  "scheduler": "مخطّط قائمة الانتظار",
+  "analytics": "التحليلات",
+  "competitors": "المنافسون",
+  "comments": "التعليقات",
+  "socialAccounts": "حسابات التواصل الاجتماعي",
+  "agency": "الوكالة",
+  "settings": "الإعدادات",
+  "approvals": "الموافقات",
+  "auditLogs": "سجلّ التدقيق",
+  "activeWorkspace": "مساحة العمل النشطة:",
+  "openMenu": "فتح القائمة",
+  "logout": "تسجيل الخروج",
+  "loadingPanel": "جارٍ تحميل اللوحة…"
+}
