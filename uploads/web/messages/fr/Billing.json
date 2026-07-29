@@ -1,0 +1,12 @@
+{
+  "atLimit": "Limite du forfait atteinte : {label} ({used}/{limit}).",
+  "nearLimit": "Vous approchez de la limite du forfait : {label} ({used}/{limit}).",
+  "managePlan": "Gérer le forfait",
+  "usage": {
+    "members": "membres de l'équipe",
+    "socialAccounts": "comptes sociaux",
+    "storageMb": "espace de stockage",
+    "aiGenerations": "générations IA",
+    "scheduledPosts": "publications planifiées"
+  }
+}

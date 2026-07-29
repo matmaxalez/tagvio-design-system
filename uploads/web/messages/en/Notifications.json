@@ -1,0 +1,19 @@
+{
+  "title": "Notifications",
+  "markAllRead": "Mark all read",
+  "clearRead": "Clear read",
+  "empty": "No notifications",
+  "markRead": "Mark read",
+  "push": {
+    "title": "Push notifications",
+    "description": "Get notified about important activity even when Tagv isn't open.",
+    "enabled": "Push notifications enabled",
+    "disabled": "Push notifications disabled",
+    "enable": "Enable",
+    "disable": "Disable",
+    "notConfigured": "Push notifications are not configured.",
+    "permissionDenied": "Notification permission was denied.",
+    "enableFailed": "Failed to enable push notifications.",
+    "disableFailed": "Failed to disable push notifications."
+  }
+}

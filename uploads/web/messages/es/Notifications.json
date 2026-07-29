@@ -1,0 +1,19 @@
+{
+  "title": "Notificaciones",
+  "markAllRead": "Marcar todo como leído",
+  "clearRead": "Borrar leídas",
+  "empty": "No hay notificaciones",
+  "markRead": "Marcar como leída",
+  "push": {
+    "title": "Notificaciones push",
+    "description": "Recibe avisos sobre actividad importante incluso cuando Tagv no esté abierto.",
+    "enabled": "Notificaciones push activadas",
+    "disabled": "Notificaciones push desactivadas",
+    "enable": "Activar",
+    "disable": "Desactivar",
+    "notConfigured": "Las notificaciones push no están configuradas.",
+    "permissionDenied": "Se denegó el permiso de notificaciones.",
+    "enableFailed": "No se pudieron activar las notificaciones push.",
+    "disableFailed": "No se pudieron desactivar las notificaciones push."
+  }
+}

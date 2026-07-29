@@ -1,0 +1,102 @@
+{
+  "title": "Dashboard",
+  "welcome": "Welcome back, {name}! Manage your publications and analytics in one place.",
+  "loadingDashboard": "Loading dashboard...",
+  "errors": {
+    "loadFailed": "Failed to load the dashboard. Please try again.",
+    "workspaceCreateFailed": "Workspace could not be created.",
+    "inviteFailed": "Invitation could not be saved.",
+    "roleUpdateFailed": "Member role could not be updated.",
+    "removeMemberFailed": "Member could not be removed.",
+    "retryFailed": "Failed to retry publication."
+  },
+  "setup": {
+    "welcomeTitle": "Welcome to Tagv!",
+    "welcomeSubtitle": "Create your first workspace to start scheduling content.",
+    "workspaceNameLabel": "Workspace Name",
+    "workspaceNamePlaceholder": "e.g. My Company",
+    "timezoneLabel": "Default Timezone",
+    "creating": "Creating Workspace...",
+    "getStarted": "Get Started"
+  },
+  "quickActions": {
+    "contentStudio": "Content Studio",
+    "createPost": "Create Post",
+    "mediaLibrary": "Media Library",
+    "uploadFile": "Upload File",
+    "socialAccounts": "Social Accounts",
+    "connectChannel": "Connect Channel",
+    "publishingCalendar": "Publishing Calendar",
+    "openCalendar": "Open Calendar"
+  },
+  "checklist": {
+    "heading": "Getting Started Checklist",
+    "hide": "Hide Checklist",
+    "show": "Show Checklist",
+    "done": "Done",
+    "pending": "Pending",
+    "start": "Start",
+    "steps": {
+      "createWorkspace": "Create workspace",
+      "connectProfile": "Connect profile",
+      "uploadMedia": "Upload media",
+      "draftVariant": "Draft variant",
+      "schedulePost": "Schedule post"
+    }
+  },
+  "failures": {
+    "heading": "Active Publishing Failures ({count})",
+    "failedAt": "Failed at",
+    "retrying": "Retrying...",
+    "queueDetails": "Queue Details"
+  },
+  "queue": {
+    "heading": "Upcoming Queue",
+    "empty": "No upcoming publications queued.",
+    "scheduleVariant": "Schedule Variant",
+    "colSchedule": "Schedule",
+    "colTitle": "Title",
+    "colPlatform": "Platform",
+    "colStatus": "Status"
+  },
+  "media": {
+    "heading": "Recent Uploads",
+    "manage": "Manage Media",
+    "empty": "No media uploaded yet.",
+    "upload": "Upload Media",
+    "video": "VIDEO"
+  },
+  "profiles": {
+    "heading": "Connected Profiles",
+    "manage": "Manage",
+    "empty": "No social accounts connected.",
+    "connect": "Connect profile"
+  },
+  "team": {
+    "heading": "Team Settings",
+    "noMembers": "No members loaded.",
+    "you": "(you)",
+    "remove": "Remove",
+    "inviteMember": "Invite Member",
+    "emailPlaceholder": "email@example.com",
+    "inviteRole": "Invite Role",
+    "savedMessage": "Invitation saved! Share this link with the user to let them join:",
+    "copyLink": "Copy Link",
+    "inviting": "Inviting...",
+    "sendInvitation": "Send Invitation"
+  },
+  "workspaces": {
+    "heading": "Workspaces ({count})",
+    "newNameLabel": "New Workspace Name",
+    "newNamePlaceholder": "e.g. My Next Workspace",
+    "timezoneLabel": "Timezone",
+    "creating": "Creating...",
+    "create": "Create Workspace"
+  },
+  "roles": {
+    "owner": "owner",
+    "admin": "admin",
+    "editor": "editor",
+    "viewer": "viewer"
+  }
+}

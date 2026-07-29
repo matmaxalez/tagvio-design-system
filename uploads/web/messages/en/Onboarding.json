@@ -1,0 +1,26 @@
+{
+  "welcome": {
+    "title": "Welcome to Tagv",
+    "body": "Your workspace <strong>{workspace}</strong> is ready — let's get everything set up.",
+    "duration": "Takes about 2 minutes",
+    "start": "Get started"
+  },
+  "skip": "Skip",
+  "social": {
+    "title": "Connect your social accounts",
+    "body": "Link your social profiles so you can publish and schedule posts across all your channels from one place.",
+    "hint": "<strong>Tip:</strong> you can add more accounts anytime from settings.",
+    "connect": "Connect accounts"
+  },
+  "later": "Later",
+  "team": {
+    "title": "Invite your team",
+    "body": "Work together with your teammates. Invite them to collaborate on content, approvals and scheduling.",
+    "invite": "Invite team members"
+  },
+  "done": {
+    "title": "You're all set",
+    "body": "Everything's ready. Create your first post and start publishing across your channels.",
+    "createPost": "Create first post"
+  }
+}

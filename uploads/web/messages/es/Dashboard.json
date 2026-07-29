@@ -1,0 +1,102 @@
+{
+  "title": "Panel",
+  "welcome": "¡Bienvenido de nuevo, {name}! Gestiona tus publicaciones y analíticas en un solo lugar.",
+  "loadingDashboard": "Cargando panel...",
+  "errors": {
+    "loadFailed": "No se pudo cargar el panel. Inténtalo de nuevo.",
+    "workspaceCreateFailed": "No se pudo crear el espacio de trabajo.",
+    "inviteFailed": "No se pudo guardar la invitación.",
+    "roleUpdateFailed": "No se pudo actualizar el rol del miembro.",
+    "removeMemberFailed": "No se pudo eliminar al miembro.",
+    "retryFailed": "No se pudo reintentar la publicación."
+  },
+  "setup": {
+    "welcomeTitle": "¡Bienvenido a Tagv!",
+    "welcomeSubtitle": "Crea tu primer espacio de trabajo para empezar a programar contenido.",
+    "workspaceNameLabel": "Nombre del espacio de trabajo",
+    "workspaceNamePlaceholder": "p. ej. My Company",
+    "timezoneLabel": "Zona horaria predeterminada",
+    "creating": "Creando espacio de trabajo...",
+    "getStarted": "Comenzar"
+  },
+  "quickActions": {
+    "contentStudio": "Estudio de contenido",
+    "createPost": "Crear publicación",
+    "mediaLibrary": "Biblioteca multimedia",
+    "uploadFile": "Subir archivo",
+    "socialAccounts": "Cuentas sociales",
+    "connectChannel": "Conectar canal",
+    "publishingCalendar": "Calendario de publicaciones",
+    "openCalendar": "Abrir calendario"
+  },
+  "checklist": {
+    "heading": "Lista de tareas para empezar",
+    "hide": "Ocultar lista",
+    "show": "Mostrar lista",
+    "done": "Hecho",
+    "pending": "Pendiente",
+    "start": "Empezar",
+    "steps": {
+      "createWorkspace": "Crear espacio de trabajo",
+      "connectProfile": "Conectar perfil",
+      "uploadMedia": "Subir contenido multimedia",
+      "draftVariant": "Redactar variante",
+      "schedulePost": "Programar publicación"
+    }
+  },
+  "failures": {
+    "heading": "Fallos de publicación activos ({count})",
+    "failedAt": "Falló el",
+    "retrying": "Reintentando...",
+    "queueDetails": "Detalles de la cola"
+  },
+  "queue": {
+    "heading": "Próxima cola",
+    "empty": "No hay publicaciones próximas en la cola.",
+    "scheduleVariant": "Programar variante",
+    "colSchedule": "Programación",
+    "colTitle": "Título",
+    "colPlatform": "Plataforma",
+    "colStatus": "Estado"
+  },
+  "media": {
+    "heading": "Subidas recientes",
+    "manage": "Gestionar contenido multimedia",
+    "empty": "Aún no se ha subido contenido multimedia.",
+    "upload": "Subir contenido multimedia",
+    "video": "VÍDEO"
+  },
+  "profiles": {
+    "heading": "Perfiles conectados",
+    "manage": "Gestionar",
+    "empty": "No hay cuentas sociales conectadas.",
+    "connect": "Conectar perfil"
+  },
+  "team": {
+    "heading": "Ajustes del equipo",
+    "noMembers": "No se cargaron miembros.",
+    "you": "(tú)",
+    "remove": "Eliminar",
+    "inviteMember": "Invitar miembro",
+    "emailPlaceholder": "email@example.com",
+    "inviteRole": "Rol de invitación",
+    "savedMessage": "¡Invitación guardada! Comparte este enlace con el usuario para que pueda unirse:",
+    "copyLink": "Copiar enlace",
+    "inviting": "Invitando...",
+    "sendInvitation": "Enviar invitación"
+  },
+  "workspaces": {
+    "heading": "Espacios de trabajo ({count})",
+    "newNameLabel": "Nombre del nuevo espacio de trabajo",
+    "newNamePlaceholder": "p. ej. Mi próximo espacio de trabajo",
+    "timezoneLabel": "Zona horaria",
+    "creating": "Creando...",
+    "create": "Crear espacio de trabajo"
+  },
+  "roles": {
+    "owner": "propietario",
+    "admin": "administrador",
+    "editor": "editor",
+    "viewer": "lector"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "pageTitle": "Tu perfil",
+  "pageDescription": "Gestiona tu información personal, contraseña y ajustes de seguridad de la cuenta.",
+  "loading": "Cargando perfil…",
+  "profileCardTitle": "Detalles del perfil",
+  "emailLabel": "Dirección de correo electrónico (no se puede cambiar)",
+  "nameLabel": "Nombre completo / Nombre",
+  "profileSuccess": "Detalles del perfil actualizados correctamente.",
+  "updateError": "No se pudo actualizar el perfil.",
+  "saveChanges": "Guardar cambios",
+  "changePassword": "Cambiar contraseña",
+  "currentPasswordLabel": "Contraseña actual",
+  "newPasswordLabel": "Nueva contraseña",
+  "confirmPasswordLabel": "Confirmar nueva contraseña",
+  "passwordMismatch": "Las nuevas contraseñas no coinciden.",
+  "passwordChangeError": "No se pudo cambiar la contraseña.",
+  "passwordSuccess": "Contraseña cambiada correctamente."
+}

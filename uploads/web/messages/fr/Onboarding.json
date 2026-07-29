@@ -1,0 +1,26 @@
+{
+  "welcome": {
+    "title": "Bienvenue sur Tagv",
+    "body": "Votre espace de travail <strong>{workspace}</strong> est prêt — configurons tout ensemble.",
+    "duration": "Environ 2 minutes",
+    "start": "Commencer"
+  },
+  "skip": "Ignorer",
+  "social": {
+    "title": "Connectez vos comptes sociaux",
+    "body": "Reliez vos profils sociaux afin de publier et planifier des publications sur tous vos canaux depuis un seul endroit.",
+    "hint": "<strong>Astuce :</strong> vous pouvez ajouter d'autres comptes à tout moment depuis les paramètres.",
+    "connect": "Connecter des comptes"
+  },
+  "later": "Plus tard",
+  "team": {
+    "title": "Invitez votre équipe",
+    "body": "Collaborez avec vos coéquipiers. Invitez-les à participer au contenu, aux approbations et à la planification.",
+    "invite": "Inviter des membres de l'équipe"
+  },
+  "done": {
+    "title": "Tout est prêt",
+    "body": "Tout est configuré. Créez votre première publication et commencez à publier sur vos canaux.",
+    "createPost": "Créer la première publication"
+  }
+}
