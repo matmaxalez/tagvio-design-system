@@ -1,0 +1,26 @@
+{
+  "welcome": {
+    "title": "Bem-vindo ao Tagv",
+    "body": "O seu espaço de trabalho <strong>{workspace}</strong> está pronto — vamos configurar tudo.",
+    "duration": "Demora cerca de 2 minutos",
+    "start": "Começar"
+  },
+  "skip": "Ignorar",
+  "social": {
+    "title": "Ligue as suas contas de redes sociais",
+    "body": "Associe os seus perfis sociais para poder publicar e agendar publicações em todos os seus canais a partir de um único lugar.",
+    "hint": "<strong>Dica:</strong> pode adicionar mais contas a qualquer momento nas definições.",
+    "connect": "Ligar contas"
+  },
+  "later": "Mais tarde",
+  "team": {
+    "title": "Convide a sua equipa",
+    "body": "Colabore com os seus colegas de equipa. Convide-os para colaborar em conteúdo, aprovações e agendamento.",
+    "invite": "Convidar membros da equipa"
+  },
+  "done": {
+    "title": "Está tudo pronto",
+    "body": "Tudo pronto. Crie a sua primeira publicação e comece a publicar em todos os seus canais.",
+    "createPost": "Criar primeira publicação"
+  }
+}
